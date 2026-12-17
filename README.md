@@ -1,16 +1,20 @@
-## Hi there 👋
+# Indraneel Rananaware
 
-<!--
-**xerxes0001/xerxes0001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build security tooling, local AI, and Android apps. Most of what I make is
+meant to run on your own machine, with the data staying there.
 
-Here are some ideas to get you started:
+## What I'm building now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Krane](https://github.com/xerxes0001/Krane)** is a clipboard and file
+sharing app: an Android app, a Windows app, and a small relay you host
+yourself. Text sync works end to end today; file transfer is being finished.
+
+**[Hexa_Sentinel](https://github.com/xerxes0001/Hexa_Sentinel)** is local-only
+security telemetry. It collects network and process metadata, scores it with a
+small ONNX classifier, and explains what it found without sending the data
+anywhere. Still a prototype.
+
+## Working together
+
+I'm open to collaborating on security tooling, on-device ML, or Android work.
+Message me here on GitHub, or open an issue on whichever repo is closest.

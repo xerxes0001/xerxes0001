@@ -2,13 +2,23 @@
 
 Second-year B.Tech Computer Engineering student in Pune. I build security tooling that keeps its data on the machine that produced it: Python for the analysis, Kotlin and C# when it has to run on a device.
 
-## Merged upstream: OWASP legacy2mcp
+## Open source
 
-[legacy2mcp](https://github.com/OWASP/legacy2mcp) turns legacy enterprise systems into MCP servers. Two of my pull requests are in `main`.
+| Project | Change | State |
+| --- | --- | --- |
+| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#242](https://github.com/OWASP/legacy2mcp/pull/242) Salesforce connection guide, 402 lines, tested on a real org | merged |
+| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#244](https://github.com/OWASP/legacy2mcp/pull/244) Next.js server actions found as POST entry points in `analyze` | merged |
+| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#247](https://github.com/OWASP/legacy2mcp/pull/247) server action identity, and the whole directive prologue read | open |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17227](https://github.com/DefectDojo/django-DefectDojo/pull/17227) a malformed XML report answers 400, not 500 | open |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17228](https://github.com/DefectDojo/django-DefectDojo/pull/17228) CyberWatch CVEs imported with their affected products | open |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17229](https://github.com/DefectDojo/django-DefectDojo/pull/17229) a reimport refreshes the matched finding's occurrence count | open |
+| [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4260](https://github.com/intelowlproject/IntelOwl/pull/4260) export `docker/.env.start.test` so compose sees it | open |
+| [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4261](https://github.com/intelowlproject/IntelOwl/pull/4261) match every address inside a Spamhaus_DROP range | open |
+| [fastify](https://github.com/fastify/fastify) | [#7400](https://github.com/fastify/fastify/pull/7400) send SharedArrayBuffer-backed TypedArrays as binary | open |
+| [Hypothesis](https://github.com/HypothesisWorks/hypothesis) | [#5058](https://github.com/HypothesisWorks/hypothesis/pull/5058) tear down explain-phase monitoring when the last tracer exits | open |
+| [capa-rules](https://github.com/mandiant/capa-rules) | [#1229](https://github.com/mandiant/capa-rules/pull/1229) stop reading PNG IDAT chunks as IDA references | open |
 
-**[#242](https://github.com/OWASP/legacy2mcp/pull/242), the Salesforce connection guide.** [docs/connecting/salesforce.md](https://github.com/OWASP/legacy2mcp/blob/main/docs/connecting/salesforce.md), 402 lines. Salesforce is awkward for this project in three ways: the SOAP WSDL is generated per org, the REST API publishes no OpenAPI document, and the service address moves after login. The guide says what the code does with each one, tested against a Developer Edition org (Winter '27, API v62.0) with legacy2mcp 0.8.0, and says plainly what was not tested. The maintainer who merged it called it "the most honest connection guide we have". Its two gaps are filed as [#240](https://github.com/OWASP/legacy2mcp/issues/240) (no way to set the SOAP service address) and [#241](https://github.com/OWASP/legacy2mcp/issues/241) (`allow_write_operations: false` leaves nine state-changing SOAP operations exposed, `sendEmail` among them).
-
-**[#244](https://github.com/OWASP/legacy2mcp/pull/244), Next.js server actions in `analyze`.** `analyze` only saw route files, so every server action was missing from the report. A module whose first statement is `"use server"` now yields one POST entry point per exported async function, with `path` left unset instead of inventing a URL, because a server action has none. [#247](https://github.com/OWASP/legacy2mcp/pull/247) is open with the two fixes the reviewer flagged as non-blocking: tools named after the action instead of `create` / `create_2`, and a refusal note that stops saying the method isn't concrete.
+The Salesforce guide is the one that landed hardest: the maintainer who merged it called it "the most honest connection guide we have", and its two gaps became [#240](https://github.com/OWASP/legacy2mcp/issues/240) and [#241](https://github.com/OWASP/legacy2mcp/issues/241). The server-action work leaves `path` unset instead of inventing a URL, since a server action has none. Also filed: OWASP Nest [#6169](https://github.com/OWASP/Nest/issues/6169), `/api/v0/projects/` returning 500 for projects with no source timestamps.
 
 ## Projects
 
@@ -25,10 +35,6 @@ Built as a research prototype for the Qualcomm Snapdragon AI Lab Build and Prese
 **[Krane](https://github.com/xerxes0001/Krane)**: one clipboard across phone and PC. Android app in Kotlin and Jetpack Compose, Windows app in WPF, and a small Node relay you host yourself. A six-character pair code joins the two, and text lands in the editor and the system clipboard on both ends. Since 0.1 it has picked up chunked file transfer over the same WebSocket, linked friends (a friend code per install, requests, direct text and file sends), and phone-to-phone transfers over a WebRTC data channel with DTLS, where the relay only carries the signaling and falls back to the encrypted relay path when a network blocks peer-to-peer. Automatic clipboard watching, real accounts and TLS are next.
 
 **[Sentinel-X](https://github.com/xerxes0001/Sentinel-X)**: a privacy-first Android scanner, still at the design stage. The repo holds the docs and the Gradle scaffold for a Kotlin, Compose and Room app that reports MALICIOUS, RISKY or UNKNOWN instead of calling an unmatched file safe. The app source is not published yet.
-
-## Also in review upstream
-
-Fixes open in other people's projects: DefectDojo (three importers: a malformed XML report answering 400 instead of 500, CyberWatch CVEs imported with their affected products, a reimport's occurrence count), IntelOwl (Spamhaus_DROP range matching, and a `docker/.env.start.test` export the compose file never saw), fastify (SharedArrayBuffer-backed TypedArrays sent as binary), Hypothesis (explain-phase monitoring not torn down when the last tracer exits), and mandiant capa-rules (a regex that read PNG IDAT chunks as IDA references). One issue in OWASP Nest: `/api/v0/projects/` returning 500 for projects with no source timestamps.
 
 ## Stack
 

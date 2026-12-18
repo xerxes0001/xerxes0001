@@ -24,17 +24,30 @@ The Salesforce guide is the one that landed hardest: the maintainer who merged i
 
 **[Hexa_Sentinel](https://github.com/xerxes0001/Hexa_Sentinel)**: a BGP hijack console for Indian networks, with a local detection pipeline behind it.
 
-- React and Vite dashboard fed by live APNIC delegation data and RIPE RIS: incident feed, threat globe, attack heatmap, per-country history.
-- Blast radius simulator that walks a modelled AS topology with Gao-Rexford export rules, to predict which networks would propagate a hijacked route.
-- The preventive half: an RPKI gap scanner that audits monitored prefixes against live ROA coverage, a MANRS scorecard that scores only the one action it can actually measure, campaign detection across incidents, and generated countermeasures (ROA, RTBH, Flowspec, more-specific announcement) with CERT-In and ISP notification drafts.
-- Local FastAPI service: scapy capture into a rolling 30-second window, an 80-feature vector, an ONNX classifier at a 0.85 threshold, then Llama 3.2 3B through Qualcomm AI Hub for the plain-language report. Falls back to a deterministic template, and to simulated capture, when the NPU, the model or Npcap is missing.
-- Demo mode replays scripted incidents through the same components, so a stage demo does not depend on the venue wifi. 11 Vitest suites cover the engine, data and demo modules.
+- React and Vite dashboard on a live RIPE RIS WebSocket feed filtered to Indian ASNs; incident confidence is scored from BGP signals (path length, prepends, communities).
+- Blast radius simulator that walks a modelled AS graph with Gao-Rexford export rules, to predict which networks would propagate a hijacked route.
+- RPKI gap scanner against Cloudflare's RPKI API, a MANRS scorecard that scores only the one action it can measure, campaign detection over a shared attacker ASN or country, and generated ROA, RTBH, Flowspec and more-specific configs with CERT-In and ISP NOC drafts.
+- Local pipeline: scapy capture into a rolling 30-second window, an 80-feature vector, an ONNX classifier on the Hexagon NPU at a 0.85 threshold, then Llama 3.2 3B from Qualcomm AI Hub for the report, with template and simulated-capture fallbacks.
 
-Built as a research prototype for the Qualcomm Snapdragon AI Lab Build and Present Challenge 2026. The latency and power numbers in its README are design targets, not measurements.
+Built as a research prototype for the Qualcomm Snapdragon AI Lab Build and Present Challenge 2026. Demo mode replays scripted incidents through the same components, 11 Vitest suites cover the engine, data and demo modules, and the latency and power figures are design targets, not measurements.
 
-**[Krane](https://github.com/xerxes0001/Krane)**: one clipboard across phone and PC. Android app in Kotlin and Jetpack Compose, Windows app in WPF, and a small Node relay you host yourself. A six-character pair code joins the two, and text lands in the editor and the system clipboard on both ends. Since 0.1 it has picked up chunked file transfer over the same WebSocket, linked friends (a friend code per install, requests, direct text and file sends), and phone-to-phone transfers over a WebRTC data channel with DTLS, where the relay only carries the signaling and falls back to the encrypted relay path when a network blocks peer-to-peer. Automatic clipboard watching, real accounts and TLS are next.
+**[Krane](https://github.com/xerxes0001/Krane)**: one clipboard across phone and PC, as an Android app in Kotlin and Compose, a Windows app in WPF, and a Node relay you host yourself.
 
-**[Sentinel-X](https://github.com/xerxes0001/Sentinel-X)**: a privacy-first Android scanner, still at the design stage. The repo holds the docs and the Gradle scaffold for a Kotlin, Compose and Room app that reports MALICIOUS, RISKY or UNKNOWN instead of calling an unmatched file safe. The app source is not published yet.
+- Pairing is a 6-character code (no 0/O/1/I/L) that joins a relay room of up to 8 sockets; sent text arrives in the other device's editor and its system clipboard.
+- Files chunk over the same WebSocket behind a 16-byte transfer id, land in `Downloads/Krane`, and stay a `.krane-part` file until the last chunk arrives.
+- Each install makes a 12-character account id, the relay keeps only the secret's SHA-256, and the friend code is that id as `XXXX-XXXX-XXXX`, with links persisted in `server/data/accounts.json`.
+- Android-to-Android transfers open a WebRTC data channel with DTLS and a 12-second open timeout; on failure, files up to 2 GB go over the relay encrypted with ephemeral ECDH P-256 and AES-256-GCM.
+
+Version 0.3.1. No automatic clipboard watching, no clipboard encryption, no resume, no TURN, no tests; `ws://` is plaintext unless it runs behind the shipped Caddy setup, and CI builds the debug APK on every push.
+
+**[Sentinel-X](https://github.com/xerxes0001/Sentinel-X)**: a privacy-first Android scanner for Android 10 and newer, published at the design stage.
+
+- Docs and Gradle configuration only: Android Gradle Plugin 8.7.3, Kotlin 2.0.21, Compose, KSP. `settings.gradle.kts` includes an `:app` module that is not published, so a sync fails today.
+- Verdicts are `MALICIOUS`, `RISKY` or `UNKNOWN`; there is no safe verdict, and an unmatched hash is never reported as clean.
+- Access is per selected item through the Android pickers, files are hashed locally, and scan metadata stays in the app's own database.
+- Planned in order: the Compose app module, then the Python tools (APK inspection, ECDSA P-256 signed indicator bundles with tamper and rollback checks, copy-only quarantine with hash-verified restore), then the Gradle wrapper and CI.
+
+Nothing in the tree has been built, run or tested, and no test count, model or APK is claimed.
 
 ## Stack
 

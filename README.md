@@ -11,6 +11,7 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#247](https://github.com/OWASP/legacy2mcp/pull/247) server action identity, and the whole directive prologue read | merged |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17227](https://github.com/DefectDojo/django-DefectDojo/pull/17227) a malformed XML report answers 400, not 500 | merged |
 | [bat](https://github.com/sharkdp/bat) | [#4252](https://github.com/sharkdp/bat/pull/4252) bound the tab placeholder by the terminal width, ending a `--tabs` OOM | merged |
+| [detekt](https://github.com/detekt/detekt) | [#10018](https://github.com/detekt/detekt/pull/10018) `MayBeConstant` stops reporting vals that cannot legally be `const` | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#254](https://github.com/OWASP/legacy2mcp/pull/254) nine write verbs added to the write-verb prefix list, part 1 of #241 | open |
 | [accordproject/template-engine](https://github.com/accordproject/template-engine) | [#266](https://github.com/accordproject/template-engine/pull/266) numbers drafted as text use the generation locale, not always Indian English | open |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17228](https://github.com/DefectDojo/django-DefectDojo/pull/17228) CyberWatch CVEs imported with their affected products | open |
@@ -20,13 +21,14 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4260](https://github.com/intelowlproject/IntelOwl/pull/4260) export `docker/.env.start.test` so compose sees it | open |
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4261](https://github.com/intelowlproject/IntelOwl/pull/4261) match every address inside a Spamhaus_DROP range | open |
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4262](https://github.com/intelowlproject/IntelOwl/pull/4262) an evaluation on a hash can be saved: `signatures` is read-only | open |
-| [detekt](https://github.com/detekt/detekt) | [#10018](https://github.com/detekt/detekt/pull/10018) `MayBeConstant` stops reporting vals that cannot legally be `const` | open |
 | [axios](https://github.com/axios/axios) | [#11576](https://github.com/axios/axios/pull/11576) keep `error.toJSON()` working when a config getter throws | open |
 | [goreleaser](https://github.com/goreleaser/goreleaser) | [#7416](https://github.com/goreleaser/goreleaser/pull/7416) `init` detects Poetry projects with no packages list instead of uv | open |
 | [fastify](https://github.com/fastify/fastify) | [#7400](https://github.com/fastify/fastify/pull/7400) send SharedArrayBuffer-backed TypedArrays as binary | open |
 | [Scrapling](https://github.com/D4Vinci/Scrapling) | [#631](https://github.com/D4Vinci/Scrapling/pull/631) match `allowed_domains` by host, not netloc, so a port is allowed | open |
 | [Hypothesis](https://github.com/HypothesisWorks/hypothesis) | [#5058](https://github.com/HypothesisWorks/hypothesis/pull/5058) tear down explain-phase monitoring when the last tracer exits | open |
 | [capa-rules](https://github.com/mandiant/capa-rules) | [#1229](https://github.com/mandiant/capa-rules/pull/1229) stop reading PNG IDAT chunks as IDA references | open |
+| [HSF/phoenix](https://github.com/HSF/phoenix) | [#1111](https://github.com/HSF/phoenix/pull/1111) the 3D distance overlay gets its canvas on first use, sized to the viewport | open |
+| [CircuitVerse/cv-frontend-vue](https://github.com/CircuitVerse/cv-frontend-vue) | [#1699](https://github.com/CircuitVerse/cv-frontend-vue/pull/1699) two `vue-tsc` errors in the shortcut dialog: `closest` called on an `EventTarget`, and a ref typed as `HTMLInputElement` | open |
 
 The Salesforce guide is the one that landed hardest: the maintainer who merged it called it "the most honest connection guide we have", and its two gaps became [#240](https://github.com/OWASP/legacy2mcp/issues/240) and [#241](https://github.com/OWASP/legacy2mcp/issues/241). The server-action work leaves `path` unset instead of inventing a URL, since a server action has none. Also filed: OWASP Nest [#6169](https://github.com/OWASP/Nest/issues/6169), `/api/v0/projects/` returning 500 for projects with no source timestamps.
 
@@ -68,4 +70,3 @@ Python (FastAPI, scapy, onnxruntime, numpy, pandas), JavaScript with React and V
 ## Reach me
 
 Open an issue on any repo above, or comment on one of those pull requests.
-

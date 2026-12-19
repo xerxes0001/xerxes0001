@@ -10,12 +10,16 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#244](https://github.com/OWASP/legacy2mcp/pull/244) Next.js server actions found as POST entry points in `analyze` | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#247](https://github.com/OWASP/legacy2mcp/pull/247) server action identity, and the whole directive prologue read | merged |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17227](https://github.com/DefectDojo/django-DefectDojo/pull/17227) a malformed XML report answers 400, not 500 | merged |
+| [bat](https://github.com/sharkdp/bat) | [#4252](https://github.com/sharkdp/bat/pull/4252) bound the tab placeholder by the terminal width, ending a `--tabs` OOM | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#254](https://github.com/OWASP/legacy2mcp/pull/254) nine write verbs added to the write-verb prefix list, part 1 of #241 | open |
+| [accordproject/template-engine](https://github.com/accordproject/template-engine) | [#266](https://github.com/accordproject/template-engine/pull/266) numbers drafted as text use the generation locale, not always Indian English | open |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17228](https://github.com/DefectDojo/django-DefectDojo/pull/17228) CyberWatch CVEs imported with their affected products | open |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17229](https://github.com/DefectDojo/django-DefectDojo/pull/17229) a reimport refreshes the matched finding's occurrence count | open |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17255](https://github.com/DefectDojo/django-DefectDojo/pull/17255) a comma-separated CWE string in an npm audit advisory no longer aborts the import | open |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17256](https://github.com/DefectDojo/django-DefectDojo/pull/17256) OPTIONS on the import endpoints answers with the endpoint's metadata, not 400 | open |
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4260](https://github.com/intelowlproject/IntelOwl/pull/4260) export `docker/.env.start.test` so compose sees it | open |
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4261](https://github.com/intelowlproject/IntelOwl/pull/4261) match every address inside a Spamhaus_DROP range | open |
-| [bat](https://github.com/sharkdp/bat) | [#4252](https://github.com/sharkdp/bat/pull/4252) bound the tab placeholder by the terminal width, ending a `--tabs` OOM | open |
+| [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4262](https://github.com/intelowlproject/IntelOwl/pull/4262) an evaluation on a hash can be saved: `signatures` is read-only | open |
 | [detekt](https://github.com/detekt/detekt) | [#10018](https://github.com/detekt/detekt/pull/10018) `MayBeConstant` stops reporting vals that cannot legally be `const` | open |
 | [axios](https://github.com/axios/axios) | [#11576](https://github.com/axios/axios/pull/11576) keep `error.toJSON()` working when a config getter throws | open |
 | [goreleaser](https://github.com/goreleaser/goreleaser) | [#7416](https://github.com/goreleaser/goreleaser/pull/7416) `init` detects Poetry projects with no packages list instead of uv | open |

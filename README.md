@@ -22,7 +22,7 @@
 <td align="center"><img src="https://streak-stats.demolab.com?user=xerxes0001&theme=tokyonight&background=0D1117&border=1E3A8A&stroke=38BDF8&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8" width="440" alt="Commit streak" /></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xerxes0001&layout=compact&langs_count=8&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_color=1E3A8A" width="440" alt="Most used languages" /></td>
+<td colspan="2" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xerxes0001&layout=compact&langs_count=8&exclude_repo=shelfpedia&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_color=1E3A8A" width="440" alt="Most used languages" /></td>
 </tr>
 </table>
 
@@ -64,7 +64,7 @@ The Salesforce guide is the one that landed hardest: the maintainer who merged i
 
 <table align="center">
 <tr><td align="center"><a href="https://github.com/xerxes0001/Hexa_Sentinel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=Hexa_Sentinel&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A" width="400" alt="Hexa_Sentinel" /></a></td><td align="center"><a href="https://github.com/xerxes0001/Krane"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=Krane&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A" width="400" alt="Krane" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/xerxes0001/Sentinel-X"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=Sentinel-X&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A" width="400" alt="Sentinel-X" /></a></td><td align="center"><a href="https://github.com/xerxes0001/BIScuits"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=BIScuits&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A" width="400" alt="BIScuits" /></a></td></tr>
+<tr><td align="center"><a href="https://github.com/xerxes0001/Sentinel-X"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=Sentinel-X&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A&show_owner=false" width="400" alt="Sentinel-X" /></a></td><td align="center"><a href="https://github.com/xerxes0001/BIScuits"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=BIScuits&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A" width="400" alt="BIScuits" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/xerxes0001/landfall"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=landfall&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A" width="400" alt="landfall" /></a></td><td align="center"><a href="https://github.com/xerxes0001/shelfpedia"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=shelfpedia&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A" width="400" alt="shelfpedia" /></a></td></tr>
 </table>
 

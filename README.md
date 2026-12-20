@@ -71,6 +71,23 @@ Nothing in the tree has been built, run or tested, and no test count, model or A
 
 Snapshot taken 20 December 2026. The public endpoints expose no scope, ICS code or price, so search covers number, title and committee only, and the conversational assistant the problem statement asks for is roadmap, not built.
 
+**[landfall](https://github.com/xerxes0001/landfall)**: a CLI that answers whether a stranger's pull request will land, from 90 days of a repository's own PR history.
+
+- Four signals per repository: newcomer landings (distinct authors whose first ever merged PR landed inside the window, as a share of merged human PRs), their median and p90 open-to-merge time, the project's claim gate (`none`, `comment_claim`, `assignment_required`, `checkbox_acknowledgement`, `maintainer_invite_only` or `unclear`) with the step a newcomer should actually take, and the project's stated position on AI-assisted contributions with a quote checked as a substring of the file it cites.
+- The newcomer test is one dated question per author: did this author merge anything in this repository before the window opened. Bot PRs are excluded from the numerator and the denominator, and deleted accounts stay in the denominator as `ghost_authors` without ever counting as newcomers.
+- Two schema-constrained classifiers query a local Ollama model, `llama3.2:3b` by default: an unverified quote is dropped, invalid JSON gets one repair turn, and a deterministic heuristic takes over when the model is missing, marking the report `degraded` and exiting 2. Validated model output and fetched file blobs are cached in `.landfall/cache.db`.
+- 133 test functions across 15 modules, sockets disabled for the whole suite and HTTP behind mock transports, run on Python 3.11, 3.12 and 3.13 in CI.
+
+Version 0.1.0, MIT, Python 3.11+. Phase 3 only: one JSON document per repository, with the score refinements, the HTML page, the batch command and the watchlist still listed as later work.
+
+**[shelfpedia](https://github.com/xerxes0001/shelfpedia)**: Kiwix Android, renamed and republished as ShelfPedia, an offline reader for ZIM archives, with the accessibility gaps in its search widget and its truncated section headers closed.
+
+- The app is the full Kiwix Android codebase, 1,315 files, most of it in the app and core modules, GPLv3, Gradle 9.9.3, compileSdk and targetSdk 37, minSdk 25, built under the application id `io.github.xerxes0001.shelfpedia`.
+- Accessibility changes: the launcher icon in the search widget is marked decorative instead of silencing the lint warning, the bookmarks and voice-search icons carry content descriptions, a "Search by voice" string is added, and a clickable section header announces "Expand" or "Collapse" through `onClickLabel` as it toggles.
+- The rename follows the app name into the places it is stored or shown: the search widget text, the on-device ZIM folder and the exported media path, the preferences default, and the file-provider check, which now matches `context.packageName` instead of the old hardcoded authority.
+
+Eleven files differ from kiwix-android's main branch, 45 lines added and 144 removed, most of the removals the upstream README replaced with a shorter one. The rest is upstream: 233 Kotlin test files and three GitHub workflows come with the fork, and nothing beyond the rename and those four accessibility edits has been changed.
+
 ## Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)

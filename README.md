@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,55:1E3A8A,100:0EA5E9&height=210&section=header&text=Indraneel%20Rananaware&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=security%20tooling%20that%20keeps%20its%20data%20local&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Indraneel Rananaware" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,55:1E3A8A,100:0EA5E9&height=200&section=header&text=Indraneel%20Rananaware&fontSize=46&fontColor=ffffff&fontAlignY=34&desc=security%20tooling%20that%20keeps%20its%20data%20local&descAlignY=64&descSize=16&animation=fadeIn" width="100%" alt="Indraneel Rananaware" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1100&color=38BDF8&center=true&vCenter=true&width=780&lines=BGP%20hijack%20console%20for%20Indian%20networks;Local-only%20security%20telemetry%20on%20Windows;Offline%20search%20over%2036%2C006%20Indian%20Standards;A%20CLI%20that%20answers%20whether%20a%20stranger%27s%20PR%20will%20land" alt="BGP hijack console for Indian networks; local-only security telemetry on Windows; offline search over 36,006 Indian Standards; a CLI that answers whether a stranger's PR will land" />
 
@@ -142,6 +142,6 @@ Open an issue on any repo above, or comment on one of those pull requests.
 <a href="https://github.com/xerxes0001"><img src="https://img.shields.io/badge/GitHub-xerxes0001-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://github.com/pulls?q=is%3Apr+author%3Axerxes0001"><img src="https://img.shields.io/badge/Pull%20requests-1E3A8A?style=for-the-badge&logo=git&logoColor=white" alt="Pull requests" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E3A8A,100:0B1220&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0EA5E9,50:1E3A8A,100:0B1220&height=110&section=footer" width="100%" alt="" />
 
 </div>

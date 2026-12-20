@@ -36,10 +36,13 @@
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#242](https://github.com/OWASP/legacy2mcp/pull/242) Salesforce connection guide, 402 lines, tested on a real org | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#244](https://github.com/OWASP/legacy2mcp/pull/244) Next.js server actions found as POST entry points in `analyze` | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#247](https://github.com/OWASP/legacy2mcp/pull/247) server action identity, and the whole directive prologue read | merged |
+| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#254](https://github.com/OWASP/legacy2mcp/pull/254) nine write verbs added to the write-verb prefix list, part 1 of #241 | merged |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17227](https://github.com/DefectDojo/django-DefectDojo/pull/17227) a malformed XML report answers 400, not 500 | merged |
 | [bat](https://github.com/sharkdp/bat) | [#4252](https://github.com/sharkdp/bat/pull/4252) bound the tab placeholder by the terminal width, ending a `--tabs` OOM | merged |
 | [detekt](https://github.com/detekt/detekt) | [#10018](https://github.com/detekt/detekt/pull/10018) `MayBeConstant` stops reporting vals that cannot legally be `const` | merged |
-| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#254](https://github.com/OWASP/legacy2mcp/pull/254) nine write verbs added to the write-verb prefix list, part 1 of #241 | open |
+| [goreleaser](https://github.com/goreleaser/goreleaser) | [#7416](https://github.com/goreleaser/goreleaser/pull/7416) `init` detects Poetry projects with no packages list instead of uv | merged |
+| [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | [#3269](https://github.com/OWASP/CheatSheetSeries/pull/3269) the `OutputValidator` example imports `re`, so it runs instead of raising `NameError` | merged |
+| [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | [#3267](https://github.com/OWASP/CheatSheetSeries/pull/3267) the AI agent security examples import what they use and call `datetime.now(timezone.utc)` instead of `utcnow()` | merged |
 | [accordproject/template-engine](https://github.com/accordproject/template-engine) | [#266](https://github.com/accordproject/template-engine/pull/266) numbers drafted as text use the generation locale, not always Indian English | open |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17228](https://github.com/DefectDojo/django-DefectDojo/pull/17228) CyberWatch CVEs imported with their affected products | open |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17229](https://github.com/DefectDojo/django-DefectDojo/pull/17229) a reimport refreshes the matched finding's occurrence count | open |
@@ -49,7 +52,6 @@
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4261](https://github.com/intelowlproject/IntelOwl/pull/4261) match every address inside a Spamhaus_DROP range | open |
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4262](https://github.com/intelowlproject/IntelOwl/pull/4262) an evaluation on a hash can be saved: `signatures` is read-only | open |
 | [axios](https://github.com/axios/axios) | [#11576](https://github.com/axios/axios/pull/11576) keep `error.toJSON()` working when a config getter throws | open |
-| [goreleaser](https://github.com/goreleaser/goreleaser) | [#7416](https://github.com/goreleaser/goreleaser/pull/7416) `init` detects Poetry projects with no packages list instead of uv | open |
 | [fastify](https://github.com/fastify/fastify) | [#7400](https://github.com/fastify/fastify/pull/7400) send SharedArrayBuffer-backed TypedArrays as binary | open |
 | [Scrapling](https://github.com/D4Vinci/Scrapling) | [#631](https://github.com/D4Vinci/Scrapling/pull/631) match `allowed_domains` by host, not netloc, so a port is allowed | open |
 | [Hypothesis](https://github.com/HypothesisWorks/hypothesis) | [#5058](https://github.com/HypothesisWorks/hypothesis/pull/5058) tear down explain-phase monitoring when the last tracer exits | open |

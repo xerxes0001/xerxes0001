@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="66" viewBox="0 0 900 66" role="img" aria-label="03 Stack">
+<title>03 Stack</title>
+<defs><pattern id="dot" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#262D36"/></pattern></defs>
+<rect width="900" height="66" fill="#0D1117"/>
+<text x="2" y="40" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#C8A25C" letter-spacing="2.6">03</text>
+<text x="44" y="42" font-family="Georgia,'Times New Roman',Times,serif" font-size="24" fill="#E6EDF3">Stack</text>
+<rect x="300" y="35" width="600" height="1" fill="#262D36"/>
+</svg>

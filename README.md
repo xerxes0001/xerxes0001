@@ -1,35 +1,10 @@
-<div align="center">
+<img src="./assets/banner.svg" width="100%" alt="Indraneel Rananaware. Security tooling that keeps its data on the machine that produced it. Pune, India." />
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,55:1E3A8A,100:0EA5E9&height=200&section=header&text=Indraneel%20Rananaware&fontSize=46&fontColor=ffffff&fontAlignY=34&desc=security%20tooling%20that%20keeps%20its%20data%20local&descAlignY=64&descSize=16&animation=fadeIn" width="100%" alt="Indraneel Rananaware" />
+Second-year B.Tech Computer Engineering student in Pune.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1100&color=38BDF8&center=true&vCenter=true&width=780&lines=BGP%20hijack%20console%20for%20Indian%20networks;Local-only%20security%20telemetry%20on%20Windows;Offline%20search%20over%2036%2C006%20Indian%20Standards;A%20CLI%20that%20answers%20whether%20a%20stranger%27s%20PR%20will%20land" alt="BGP hijack console for Indian networks; local-only security telemetry on Windows; offline search over 36,006 Indian Standards; a CLI that answers whether a stranger's PR will land" />
+I build security tooling that keeps its data on the machine that produced it: Python for the analysis, Kotlin and C# when it has to run on a device.
 
-<p>Second-year B.Tech Computer Engineering student in Pune.</p>
-
-<p>I build security tooling that keeps its data on the machine that produced it: Python for the analysis, Kotlin and C# when it has to run on a device.</p>
-
-<p>
-<a href="https://github.com/xerxes0001"><img src="https://img.shields.io/badge/GitHub-xerxes0001-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://github.com/xerxes0001?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Axerxes0001"><img src="https://img.shields.io/badge/Pull%20requests-1E3A8A?style=for-the-badge&logo=git&logoColor=white" alt="Pull requests" /></a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<img src="https://komarev.com/ghpvc/?username=xerxes0001&label=profile%20views&color=0EA5E9&style=for-the-badge" alt="Profile views" />
-</p>
-
-<table align="center">
-<tr>
-<td align="center"><img src="https://github-readme-stats.vercel.app/api?username=xerxes0001&show_icons=true&hide_rank=true&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&icon_color=0EA5E9&text_color=C9D1D9&border_color=1E3A8A" width="440" alt="GitHub stats" /></td>
-<td align="center"><img src="https://streak-stats.demolab.com?user=xerxes0001&theme=tokyonight&background=0D1117&border=1E3A8A&stroke=38BDF8&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8" width="440" alt="Commit streak" /></td>
-</tr>
-<tr>
-<td colspan="2" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xerxes0001&layout=compact&langs_count=8&exclude_repo=shelfpedia&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_color=1E3A8A" width="440" alt="Most used languages" /></td>
-</tr>
-</table>
-
-</div>
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:1E3A8A&height=56&section=header&text=Open%20source&fontSize=26&fontColor=ffffff&fontAlignY=64" width="100%" alt="Open source" />
+<img src="./assets/section-open-source.svg" width="100%" alt="01 Open source" />
 
 | Project | Change | State |
 | --- | --- | --- |
@@ -62,13 +37,14 @@
 
 The Salesforce guide is the one that landed hardest: the maintainer who merged it called it "the most honest connection guide we have", and its two gaps became [#240](https://github.com/OWASP/legacy2mcp/issues/240) and [#241](https://github.com/OWASP/legacy2mcp/issues/241). The server-action work leaves `path` unset instead of inventing a URL, since a server action has none. Also filed: OWASP Nest [#6169](https://github.com/OWASP/Nest/issues/6169), `/api/v0/projects/` returning 500 for projects with no source timestamps.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:1E3A8A&height=56&section=header&text=Projects&fontSize=26&fontColor=ffffff&fontAlignY=64" width="100%" alt="Projects" />
+<img src="./assets/section-projects.svg" width="100%" alt="02 Projects" />
 
-<table align="center">
-<tr><td align="center"><a href="https://github.com/xerxes0001/Hexa_Sentinel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=Hexa_Sentinel&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A" width="400" alt="Hexa_Sentinel" /></a></td><td align="center"><a href="https://github.com/xerxes0001/Krane"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=Krane&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A" width="400" alt="Krane" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/xerxes0001/Sentinel-X"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=Sentinel-X&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A&show_owner=false" width="400" alt="Sentinel-X" /></a></td><td align="center"><a href="https://github.com/xerxes0001/BIScuits"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=BIScuits&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A" width="400" alt="BIScuits" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/xerxes0001/landfall"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=landfall&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A" width="400" alt="landfall" /></a></td><td align="center"><a href="https://github.com/xerxes0001/shelfpedia"><img src="https://github-readme-stats.vercel.app/api/pin/?username=xerxes0001&repo=shelfpedia&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=0EA5E9&border_color=1E3A8A" width="400" alt="shelfpedia" /></a></td></tr>
-</table>
+<a href="https://github.com/xerxes0001/Hexa_Sentinel"><img src="./assets/card-hexa-sentinel.svg" width="100%" alt="BGP hijack console for Indian networks, with a local detection pipeline behind it. JavaScript, MIT, research prototype." /></a>
+<a href="https://github.com/xerxes0001/Krane"><img src="./assets/card-krane.svg" width="100%" alt="One clipboard across phone and PC: Android, Windows and a relay you host yourself. Kotlin, C#, Node, version 0.3.1." /></a>
+<a href="https://github.com/xerxes0001/Sentinel-X"><img src="./assets/card-sentinel-x.svg" width="100%" alt="Privacy-first Android scanner for Android 10 and newer. Kotlin, Gradle, design stage." /></a>
+<a href="https://github.com/xerxes0001/BIScuits"><img src="./assets/card-biscuits.svg" width="100%" alt="Searchable index of 36,006 Indian Standards, offline in one SQLite file. Python, Flask, SQLite FTS5." /></a>
+<a href="https://github.com/xerxes0001/landfall"><img src="./assets/card-landfall.svg" width="100%" alt="Answers whether a stranger's pull request will land, from 90 days of a repository's history. Python, MIT, version 0.1.0." /></a>
+<a href="https://github.com/xerxes0001/shelfpedia"><img src="./assets/card-shelfpedia.svg" width="100%" alt="Kiwix Android, renamed and republished, with its accessibility gaps closed. Kotlin, GPL-3.0, a fork of Kiwix." /></a>
 
 **[Hexa_Sentinel](https://github.com/xerxes0001/Hexa_Sentinel)**: a BGP hijack console for Indian networks, with a local detection pipeline behind it.
 
@@ -123,27 +99,20 @@ Version 0.1.0, MIT, Python 3.11+. Phase 3 only: one JSON document per repository
 
 Eleven files differ from kiwix-android's main branch, 45 lines added and 144 removed, most of the removals the upstream README replaced with a shorter one. The rest is upstream: 233 Kotlin test files and three GitHub workflows come with the fork, and nothing beyond the rename and those four accessibility edits has been changed.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:1E3A8A&height=56&section=header&text=Stack&fontSize=26&fontColor=ffffff&fontAlignY=64" width="100%" alt="Stack" />
+<img src="./assets/section-stack.svg" width="100%" alt="03 Stack" />
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,fastapi,kotlin,cs,js,react,vite,nodejs,androidstudio,git,github,linux&theme=dark&perline=12" alt="Python, FastAPI, Kotlin, C#, JavaScript, React, Vite, Node.js, Android Studio, Git, GitHub, Linux" />
-
-</div>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+<img src="./assets/stack.svg" width="100%" alt="Python, FastAPI, scapy, onnxruntime, numpy, pandas, SQLite; JavaScript, React, Vite; Kotlin and Jetpack Compose; C#, WPF; Node." />
 
 Python (FastAPI, scapy, onnxruntime, numpy, pandas), JavaScript with React and Vite, Kotlin and Jetpack Compose, C# and WPF, Node.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:1E3A8A&height=56&section=header&text=Reach%20me&fontSize=26&fontColor=ffffff&fontAlignY=64" width="100%" alt="Reach me" />
+<img src="./assets/section-contact.svg" width="100%" alt="04 Contact" />
 
 Open an issue on any repo above, or comment on one of those pull requests.
 
-<div align="center">
+<p align="center">
+<a href="https://github.com/xerxes0001?tab=repositories"><img src="./assets/btn-repositories.svg" width="280" alt="Repositories" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/pulls?q=is%3Apr+author%3Axerxes0001"><img src="./assets/btn-pull-requests.svg" width="280" alt="Pull requests" /></a>
+</p>
 
-<a href="https://github.com/xerxes0001"><img src="https://img.shields.io/badge/GitHub-xerxes0001-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Axerxes0001"><img src="https://img.shields.io/badge/Pull%20requests-1E3A8A?style=for-the-badge&logo=git&logoColor=white" alt="Pull requests" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0EA5E9,50:1E3A8A,100:0B1220&height=110&section=footer" width="100%" alt="" />
-
-</div>
+<img src="./assets/footer.svg" width="100%" alt="Indraneel Rananaware, github.com/xerxes0001" />

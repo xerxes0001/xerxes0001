@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="52" viewBox="0 0 280 52" role="img" aria-label="REPOSITORIES">
+<title>REPOSITORIES</title>
+<defs><pattern id="dot" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#262D36"/></pattern></defs>
+<rect width="280" height="52" fill="#151A21"/>
+<rect x="0.5" y="0.5" width="279" height="51" fill="none" stroke="#262D36"/>
+<text x="140.0" y="32" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8B949E" letter-spacing="2.6" text-anchor="middle">REPOSITORIES</text>
+</svg>

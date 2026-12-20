@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96" role="img" aria-label="Stack: PYTHON, FASTAPI, SCAPY, ONNXRUNTIME, NUMPY, PANDAS, SQLITE, JAVASCRIPT, REACT, VITE, KOTLIN, JETPACK COMPOSE, C#, WPF, NODE.JS">
+<title>Stack: PYTHON, FASTAPI, SCAPY, ONNXRUNTIME, NUMPY, PANDAS, SQLITE, JAVASCRIPT, REACT, VITE, KOTLIN, JETPACK COMPOSE, C#, WPF, NODE.JS</title>
+<defs><pattern id="dot" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#262D36"/></pattern></defs>
+<rect width="900" height="96" fill="#0D1117"/>
+<rect x="0" y="8" width="74" height="34" fill="#151A21" stroke="#C8A25C"/>
+<text x="37.0" y="30" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#E6EDF3" letter-spacing="1.4" text-anchor="middle">PYTHON</text>
+<rect x="84" y="8" width="81" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="124.5" y="30" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">FASTAPI</text>
+<rect x="175" y="8" width="67" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="208.5" y="30" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">SCAPY</text>
+<rect x="252" y="8" width="111" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="307.5" y="30" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">ONNXRUNTIME</text>
+<rect x="373" y="8" width="67" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="406.5" y="30" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">NUMPY</text>
+<rect x="450" y="8" width="74" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="487.0" y="30" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">PANDAS</text>
+<rect x="534" y="8" width="74" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="571.0" y="30" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">SQLITE</text>
+<rect x="0" y="54" width="104" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="52.0" y="76" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">JAVASCRIPT</text>
+<rect x="114" y="54" width="67" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="147.5" y="76" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">REACT</text>
+<rect x="191" y="54" width="59" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="220.5" y="76" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">VITE</text>
+<rect x="260" y="54" width="74" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="297.0" y="76" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">KOTLIN</text>
+<rect x="344" y="54" width="141" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="414.5" y="76" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">JETPACK COMPOSE</text>
+<rect x="495" y="54" width="44" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="517.0" y="76" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">C#</text>
+<rect x="549" y="54" width="52" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="575.0" y="76" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">WPF</text>
+<rect x="611" y="54" width="81" height="34" fill="#151A21" stroke="#262D36"/>
+<text x="651.5" y="76" font-family="'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#8B949E" letter-spacing="1.4" text-anchor="middle">NODE.JS</text>
+</svg>

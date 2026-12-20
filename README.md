@@ -62,6 +62,15 @@ Version 0.3.1. No automatic clipboard watching, no clipboard encryption, no resu
 
 Nothing in the tree has been built, run or tested, and no test count, model or APK is claimed.
 
+**[BIScuits](https://github.com/xerxes0001/BIScuits)**: a self-hosted search index of Indian Standards from the Bureau of Indian Standards, built for Smart India Hackathon 2026, problem statement SIH26107.
+
+- 36,006 standards in one SQLite file of about 64 MB, every status kept: 11,970 published, 9,791 revised, 376 amended, 1,631 archived and 12,238 withdrawn, with committee, year, Hindi title and ISO equivalents where BIS publishes them.
+- Ranked FTS5 search, `bm25(standards_fts, 8, 5, 1, 1, 1)` over IS number, title and committee, so `IS 456` returns `IS 456:2000` ahead of `IS 4564:1968`; word tokens prefix-match, number tokens match exactly, and FTS operators in a query are quoted away instead of breaking it.
+- Flask app on top: search with status and year facets, a permalink per standard showing every field BIS returned plus the untouched source JSON, and a JSON `/api/search` endpoint.
+- Resumable, rate-limited scraper that merges the published list (24,174 records) with a keyword sweep over digit terms, upserts on the BIS `standardId`, fills committee names for records that carry only an id, and takes `--remap` or `--import-file` for offline work.
+
+Snapshot taken 20 December 2026. The public endpoints expose no scope, ICS code or price, so search covers number, title and committee only, and the conversational assistant the problem statement asks for is roadmap, not built.
+
 ## Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)

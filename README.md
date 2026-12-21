@@ -16,8 +16,8 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 
 <p align="center">
 <img align="top" src="./assets/profile/tab-open-source.svg" width="100%" alt="Open source" />
-<a href="https://github.com/OWASP/legacy2mcp"><img align="top" src="./assets/profile/tile-owasp.svg" width="423" alt="OWASP legacy2mcp — merged Salesforce connection guide and server-action entry points" /></a><a href="https://github.com/DefectDojo/django-DefectDojo"><img align="top" src="./assets/profile/tile-defectdojo.svg" width="423" alt="DefectDojo — upstream security fixes" /></a>
-<a href="https://github.com/intelowlproject/IntelOwl"><img align="top" src="./assets/profile/tile-intelowl.svg" width="423" alt="IntelOwl — threat intel fixes" /></a><a href="https://github.com/fastify/fastify"><img align="top" src="./assets/profile/tile-runtime.svg" width="423" alt="Runtime patches in fastify, Hypothesis and capa-rules" /></a>
+<a href="https://github.com/OWASP/legacy2mcp"><img align="top" src="./assets/profile/tile-owasp.svg" width="415" alt="OWASP legacy2mcp — merged Salesforce connection guide and server-action entry points" /></a><a href="https://github.com/DefectDojo/django-DefectDojo"><img align="top" src="./assets/profile/tile-defectdojo.svg" width="415" alt="DefectDojo — upstream security fixes" /></a>
+<a href="https://github.com/intelowlproject/IntelOwl"><img align="top" src="./assets/profile/tile-intelowl.svg" width="415" alt="IntelOwl — threat intel fixes" /></a><a href="https://github.com/fastify/fastify"><img align="top" src="./assets/profile/tile-runtime.svg" width="415" alt="Runtime patches in fastify, Hypothesis and capa-rules" /></a>
 </p>
 
 | Project | Change | State |
@@ -65,7 +65,7 @@ Python (FastAPI, scapy, onnxruntime, numpy, pandas), JavaScript with React and V
 
 <p align="center">
 <img align="top" src="./assets/profile/tab-projects.svg" width="100%" alt="Projects" />
-<a href="https://github.com/xerxes0001/Hexa_Sentinel"><img align="top" src="./assets/profile/tile-hexa.svg" width="423" alt="Hexa_Sentinel — BGP hijack console for Indian networks" /></a><a href="https://github.com/xerxes0001/Krane"><img align="top" src="./assets/profile/tile-krane.svg" width="423" alt="Krane — one clipboard across phone and PC" /></a>
+<a href="https://github.com/xerxes0001/Hexa_Sentinel"><img align="top" src="./assets/profile/tile-hexa.svg" width="415" alt="Hexa_Sentinel — BGP hijack console for Indian networks" /></a><a href="https://github.com/xerxes0001/Krane"><img align="top" src="./assets/profile/tile-krane.svg" width="415" alt="Krane — one clipboard across phone and PC" /></a>
 </p>
 
 **[Hexa_Sentinel](https://github.com/xerxes0001/Hexa_Sentinel)**: a BGP hijack console for Indian networks, with a local detection pipeline behind it.
@@ -123,7 +123,7 @@ Eleven files differ from kiwix-android's main branch, 45 lines added and 144 rem
 
 <p align="center">
 <img align="top" src="./assets/profile/tab-contact.svg" width="100%" alt="Contact" />
-<a href="mailto:aurilxerxes001@gmail.com"><img align="top" src="./assets/profile/contact-email.svg" width="209" alt="Email: aurilxerxes001@gmail.com" /></a><a href="https://github.com/xerxes0001"><img align="top" src="./assets/profile/contact-github.svg" width="209" alt="GitHub: @xerxes0001" /></a><a href="https://nest.owasp.org/members/xerxes0001"><img align="top" src="./assets/profile/contact-owasp.svg" width="209" alt="OWASP: Nest member profile" /></a><a href="https://github.com/xerxes0001?tab=repositories"><img align="top" src="./assets/profile/contact-repos.svg" width="214" alt="Repositories: browse all public repos" /></a>
+<a href="mailto:aurilxerxes001@gmail.com"><img align="top" src="./assets/profile/contact-email.svg" width="207" alt="Email: aurilxerxes001@gmail.com" /></a><a href="https://github.com/xerxes0001"><img align="top" src="./assets/profile/contact-github.svg" width="207" alt="GitHub: @xerxes0001" /></a><a href="https://nest.owasp.org/members/xerxes0001"><img align="top" src="./assets/profile/contact-owasp.svg" width="207" alt="OWASP: Nest member profile" /></a><a href="https://github.com/xerxes0001?tab=repositories"><img align="top" src="./assets/profile/contact-repos.svg" width="208" alt="Repositories: browse all public repos" /></a>
 </p>
 
 Open an issue on any repo above, or comment on one of those pull requests.

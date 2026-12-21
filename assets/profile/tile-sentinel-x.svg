@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="196" viewBox="0 0 423 196" role="img" aria-label="Sentinel-X — On-device APK scanner · Android 10+">
+  <title>Sentinel-X — On-device APK scanner · Android 10+</title>
+  <defs>
+    <clipPath id="c"><rect width="423" height="196" rx="12"/></clipPath>
+    <radialGradient id="glow"><stop offset="0" stop-color="#9AA7B8" stop-opacity=".16"/><stop offset="1" stop-color="#9AA7B8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".30"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".055"/><stop offset=".55" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <style>@keyframes f{from{opacity:0}to{opacity:1}}.g1{animation:f .6s ease both}.g2{animation:f .6s .12s ease both}.g3{animation:f .6s .24s ease both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="423" height="196" fill="#000000"/>
+    <ellipse cx="56" cy="26" rx="150" ry="95" fill="url(#glow)"><animate attributeName="opacity" values="0.18;1;0.18" dur="5s" begin="1.8s" repeatCount="indefinite"/></ellipse>
+    <rect width="100%" height="100%" fill="url(#sheen)"/>
+    <rect width="100%" height="100%" filter="url(#grain)" opacity=".055"/>
+    <g><rect x="-220" y="-40" width="200" height="300" fill="url(#sweep)" transform="rotate(14)"><animateTransform attributeName="transform" type="translate" values="-220 0; 660 0" dur="4s" begin="1.8s" repeatCount="indefinite"/></rect></g>
+  </g>
+  <rect x=".5" y=".5" width="422" height="195" rx="12" fill="none" stroke="#232323"/>
+  <g class="g1">
+    <rect x="20" y="20" width="36" height="36" rx="9" fill="#0D0D0D" stroke="#232323"/>
+    <g transform="translate(28 28)" fill="none" stroke="#9AA7B8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5.5" y="1.5" width="9" height="17" rx="2.2"/>
+      <path d="M8.5 16h3"/>
+      <path d="M7.5 6.5h5M7.5 9.5h5M7.5 12.5h3"/>
+    </g>
+  </g>
+  <g class="g2">
+    <text x="68" y="35" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F4F2EC">Sentinel-X</text>
+    <text x="68" y="53" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#A8A59D">On-device APK scanner · Android 10+</text>
+    <text x="20" y="88" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#A8A59D">
+      <tspan x="20" dy="0">Privacy-first scanner: files are hashed locally and answered</tspan>
+      <tspan x="20" dy="18.5">MALICIOUS, RISKY or UNKNOWN, never clean. No safe verdict</tspan>
+      <tspan x="20" dy="18.5">exists, so an unmatched hash stays unknown. Design stage:</tspan>
+      <tspan x="20" dy="18.5">docs and Gradle only, the app module is not published yet.</tspan>
+    </text>
+  </g>
+  <g class="g3">
+    <rect x="20.0" y="160" width="120.4" height="24" rx="7" fill="#0F0F0F" stroke="#232323"/>
+    <text x="80.2" y="176" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#A8A59D">Kotlin · Compose</text>
+    <rect x="148.4" y="160" width="58.9" height="24" rx="7" fill="#0F0F0F" stroke="#232323"/>
+    <text x="177.9" y="176" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#A8A59D">Python</text>
+    <rect x="215.3" y="160" width="89.7" height="24" rx="7" fill="#0F0F0F" stroke="#232323"/>
+    <text x="260.1" y="176" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#A8A59D">ECDSA P-256</text>
+  </g>
+</svg>

@@ -66,6 +66,8 @@ Python (FastAPI, scapy, onnxruntime, numpy, pandas), JavaScript with React and V
 <p align="center">
 <img align="top" src="./assets/profile/tab-projects.svg" width="100%" alt="Projects" />
 <a href="https://github.com/xerxes0001/Hexa_Sentinel"><img align="top" src="./assets/profile/tile-hexa.svg" width="415" alt="Hexa_Sentinel — BGP hijack console for Indian networks" /></a><a href="https://github.com/xerxes0001/Krane"><img align="top" src="./assets/profile/tile-krane.svg" width="415" alt="Krane — one clipboard across phone and PC" /></a>
+<a href="https://github.com/xerxes0001/Sentinel-X"><img align="top" src="./assets/profile/tile-sentinel-x.svg" width="415" alt="Sentinel-X — privacy-first on-device APK scanner" /></a><a href="https://github.com/xerxes0001/BIScuits"><img align="top" src="./assets/profile/tile-biscuits.svg" width="415" alt="BIScuits — searchable index of Indian Standards" /></a>
+<a href="https://github.com/xerxes0001/landfall"><img align="top" src="./assets/profile/tile-landfall.svg" width="415" alt="landfall — whether a stranger's pull request will land" /></a><a href="https://github.com/xerxes0001/shelfpedia"><img align="top" src="./assets/profile/tile-shelfpedia.svg" width="415" alt="shelfpedia — Kiwix Android, offline ZIM reader" /></a>
 </p>
 
 **[Hexa_Sentinel](https://github.com/xerxes0001/Hexa_Sentinel)**: a BGP hijack console for Indian networks, with a local detection pipeline behind it.

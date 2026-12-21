@@ -35,6 +35,8 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [goreleaser](https://github.com/goreleaser/goreleaser) | [#7416](https://github.com/goreleaser/goreleaser/pull/7416) `init` detects Poetry projects with no packages list instead of uv | merged |
 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | [#3269](https://github.com/OWASP/CheatSheetSeries/pull/3269) the `OutputValidator` example imports `re`, so it runs instead of raising `NameError` | merged |
 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | [#3267](https://github.com/OWASP/CheatSheetSeries/pull/3267) the AI agent security examples import what they use and call `datetime.now(timezone.utc)` instead of `utcnow()` | merged |
+| [HSF/phoenix](https://github.com/HSF/phoenix) | [#1111](https://github.com/HSF/phoenix/pull/1111) the 3D distance overlay gets its canvas on first use, sized to the viewport | merged |
+| [HSF/phoenix](https://github.com/HSF/phoenix) | [#1128](https://github.com/HSF/phoenix/pull/1128) a track keeps its default chi2 and dof when JiveXML omits them | merged |
 | [accordproject/template-engine](https://github.com/accordproject/template-engine) | [#266](https://github.com/accordproject/template-engine/pull/266) numbers drafted as text use the generation locale, not always Indian English | open |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17228](https://github.com/DefectDojo/django-DefectDojo/pull/17228) CyberWatch CVEs imported with their affected products | open |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17229](https://github.com/DefectDojo/django-DefectDojo/pull/17229) a reimport refreshes the matched finding's occurrence count | open |
@@ -48,7 +50,6 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [Scrapling](https://github.com/D4Vinci/Scrapling) | [#631](https://github.com/D4Vinci/Scrapling/pull/631) match `allowed_domains` by host, not netloc, so a port is allowed | open |
 | [Hypothesis](https://github.com/HypothesisWorks/hypothesis) | [#5058](https://github.com/HypothesisWorks/hypothesis/pull/5058) tear down explain-phase monitoring when the last tracer exits | open |
 | [capa-rules](https://github.com/mandiant/capa-rules) | [#1229](https://github.com/mandiant/capa-rules/pull/1229) stop reading PNG IDAT chunks as IDA references | open |
-| [HSF/phoenix](https://github.com/HSF/phoenix) | [#1111](https://github.com/HSF/phoenix/pull/1111) the 3D distance overlay gets its canvas on first use, sized to the viewport | open |
 | [CircuitVerse/cv-frontend-vue](https://github.com/CircuitVerse/cv-frontend-vue) | [#1699](https://github.com/CircuitVerse/cv-frontend-vue/pull/1699) two `vue-tsc` errors in the shortcut dialog: `closest` called on an `EventTarget`, and a ref typed as `HTMLInputElement` | open |
 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | [#17688](https://github.com/stdlib-js/stdlib/pull/17688) `fs/read-file-list` builds its results with an array literal, ending the `no-new-array` lint error | closed, not merged |
 

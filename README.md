@@ -13,6 +13,8 @@ I build security tooling that keeps its data on the machine that produced it: Py
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#247](https://github.com/OWASP/legacy2mcp/pull/247) server action identity, and the whole directive prologue read | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#254](https://github.com/OWASP/legacy2mcp/pull/254) nine write verbs added to the write-verb prefix list, part 1 of #241 | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#273](https://github.com/OWASP/legacy2mcp/pull/273) IBM MQ as a second broker on the `queue` adapter: read-only `browse_<queue>`, opt-in `put_<queue>` | landed via #274 |
+| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#280](https://github.com/OWASP/legacy2mcp/pull/280) a Ruby analyzer for Rails and Sinatra: `routes.rb` and Sinatra verbs, `before_action` auth, ActiveRecord and Sidekiq effects | merged via #285 |
+| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#282](https://github.com/OWASP/legacy2mcp/pull/282) a Scala analyzer for Play, Akka HTTP and Pekko: `conf/routes` and the directive DSL, action builders as auth, Slick and Doobie effects | merged via #285 |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17227](https://github.com/DefectDojo/django-DefectDojo/pull/17227) a malformed XML report answers 400, not 500 | merged |
 | [bat](https://github.com/sharkdp/bat) | [#4252](https://github.com/sharkdp/bat/pull/4252) bound the tab placeholder by the terminal width, ending a `--tabs` OOM | merged |
 | [detekt](https://github.com/detekt/detekt) | [#10018](https://github.com/detekt/detekt/pull/10018) `MayBeConstant` stops reporting vals that cannot legally be `const` | merged |
@@ -34,7 +36,7 @@ I build security tooling that keeps its data on the machine that produced it: Py
 | [capa-rules](https://github.com/mandiant/capa-rules) | [#1229](https://github.com/mandiant/capa-rules/pull/1229) stop reading PNG IDAT chunks as IDA references | open |
 | [HSF/phoenix](https://github.com/HSF/phoenix) | [#1111](https://github.com/HSF/phoenix/pull/1111) the 3D distance overlay gets its canvas on first use, sized to the viewport | open |
 | [CircuitVerse/cv-frontend-vue](https://github.com/CircuitVerse/cv-frontend-vue) | [#1699](https://github.com/CircuitVerse/cv-frontend-vue/pull/1699) two `vue-tsc` errors in the shortcut dialog: `closest` called on an `EventTarget`, and a ref typed as `HTMLInputElement` | open |
-| [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | [#17688](https://github.com/stdlib-js/stdlib/pull/17688) `fs/read-file-list` builds its results with an array literal, ending the `no-new-array` lint error | open |
+| [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | [#17688](https://github.com/stdlib-js/stdlib/pull/17688) `fs/read-file-list` builds its results with an array literal, ending the `no-new-array` lint error | closed, not merged |
 
 legacy2mcp v0.9.0 shipped on 20 December with that broker in it: 1,625 lines added across 15 files, 36 tests over a fake `pymqi` that records every MQI call. The project's README now lists me among its contributors.
 

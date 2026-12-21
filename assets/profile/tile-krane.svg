@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="196" viewBox="0 0 423 196" role="img" aria-label="Krane — one clipboard across phone and PC">
+  <title>Krane — one clipboard across phone and PC</title>
+  <defs>
+    <clipPath id="c"><rect width="423" height="196" rx="12"/></clipPath>
+    <radialGradient id="glow"><stop offset="0" stop-color="#B48EAD" stop-opacity=".16"/><stop offset="1" stop-color="#B48EAD" stop-opacity="0"/></radialGradient>
+    <style>@keyframes f{from{opacity:0}to{opacity:1}}.g1{animation:f .6s ease both}.g2{animation:f .6s .12s ease both}.g3{animation:f .6s .24s ease both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="423" height="196" fill="#000000"/>
+    <ellipse cx="56" cy="26" rx="150" ry="95" fill="url(#glow)"/>
+  </g>
+  <rect x=".5" y=".5" width="422" height="195" rx="12" fill="none" stroke="#232323"/>
+  <g class="g1">
+    <rect x="20" y="20" width="36" height="36" rx="9" fill="#0D0D0D" stroke="#232323"/>
+    <g transform="translate(28 28)" fill="none" stroke="#B48EAD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="4.5" width="12" height="14" rx="2"/>
+      <rect x="7.5" y="2.5" width="5" height="4" rx="1"/>
+      <path d="M7 10.5h6M7 13.5h6"/>
+    </g>
+  </g>
+  <g class="g2">
+    <text x="68" y="35" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F4F2EC">Krane</text>
+    <text x="68" y="53" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#A8A59D">One clipboard · Android + Windows</text>
+    <text x="20" y="88" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#A8A59D">
+      <tspan x="20" dy="0">Six-character pairing joins a relay room of up to eight</tspan>
+      <tspan x="20" dy="18.5">sockets. Files chunk over WebSocket into Downloads/Krane,</tspan>
+      <tspan x="20" dy="18.5">and Android-to-Android transfers open a WebRTC data</tspan>
+      <tspan x="20" dy="18.5">channel with ECDH P-256 and AES-256-GCM fallback.</tspan>
+    </text>
+  </g>
+  <g class="g3">
+    <rect x="20" y="160" width="112" height="24" rx="7" fill="#0F0F0F" stroke="#232323"/>
+    <text x="76" y="176" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#A8A59D">Kotlin · Compose</text>
+    <rect x="140" y="160" width="46" height="24" rx="7" fill="#0F0F0F" stroke="#232323"/>
+    <text x="163" y="176" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#A8A59D">WPF</text>
+    <rect x="194" y="160" width="62" height="24" rx="7" fill="#0F0F0F" stroke="#232323"/>
+    <text x="225" y="176" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#A8A59D">Node.js</text>
+    <rect x="264" y="160" width="58" height="24" rx="7" fill="#0F0F0F" stroke="#232323"/>
+    <text x="293" y="176" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#A8A59D">WebRTC</text>
+  </g>
+</svg>

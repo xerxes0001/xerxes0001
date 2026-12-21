@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="36" viewBox="0 0 128 36" role="img" aria-label="Contact me">
+  <rect x="0.5" y="0.5" width="127" height="35" rx="8" fill="#F4F2EC" stroke="#F4F2EC"/>
+  <g transform="translate(14 9)" fill="none" stroke="#0B0B0B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="2.5" width="15" height="12" rx="2"/>
+    <path d="M2 4l6.5 5L15 4"/>
+  </g>
+  <text x="38" y="23" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0B0B0B">Contact me</text>
+</svg>

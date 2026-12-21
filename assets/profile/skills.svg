@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="272" viewBox="0 0 846 272" role="img" aria-label="Tech stack: Python, TypeScript, JavaScript, Kotlin, C#, SQL; scapy, capa, IntelOwl, DefectDojo, RPKI; onnxruntime, numpy, pandas, Qualcomm AI Hub; React, Vite, Jetpack Compose, WPF, Node.js, Git, Linux">
+  <title>Tech stack</title>
+  <defs>
+    <clipPath id="c"><rect width="846" height="272" rx="12"/></clipPath>
+    <radialGradient id="glow"><stop offset="0" stop-color="#6EA8FF" stop-opacity=".10"/><stop offset="1" stop-color="#6EA8FF" stop-opacity="0"/></radialGradient>
+    <style>
+      @keyframes f{from{opacity:0}to{opacity:1}}
+      .r1{animation:f .6s ease both}.r2{animation:f .6s .1s ease both}.r3{animation:f .6s .2s ease both}.r4{animation:f .6s .3s ease both}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+      text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="846" height="272" fill="#000000"/>
+    <ellipse cx="423" cy="0" rx="380" ry="140" fill="url(#glow)"/>
+  </g>
+  <rect x=".5" y=".5" width="845" height="271" rx="12" fill="none" stroke="#232323"/>
+
+  <g class="r1">
+    <text x="24" y="32" font-size="9.5" letter-spacing="1.4" fill="#6D6A64">LANGUAGES</text>
+    <rect x="24" y="40" width="74" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="38" cy="55" r="3" fill="#4B8BBE"/><text x="48" y="59" font-size="11.5" fill="#F4F2EC">Python</text>
+    <rect x="106" y="40" width="98" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="120" cy="55" r="3" fill="#3178C6"/><text x="130" y="59" font-size="11.5" fill="#F4F2EC">TypeScript</text>
+    <rect x="212" y="40" width="98" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="226" cy="55" r="3" fill="#F7DF1E"/><text x="236" y="59" font-size="11.5" fill="#F4F2EC">JavaScript</text>
+    <rect x="318" y="40" width="74" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="332" cy="55" r="3" fill="#A97BFF"/><text x="342" y="59" font-size="11.5" fill="#F4F2EC">Kotlin</text>
+    <rect x="400" y="40" width="50" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="414" cy="55" r="3" fill="#9B4F96"/><text x="424" y="59" font-size="11.5" fill="#F4F2EC">C#</text>
+    <rect x="458" y="40" width="56" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="472" cy="55" r="3" fill="#6D6A64"/><text x="482" y="59" font-size="11.5" fill="#F4F2EC">SQL</text>
+  </g>
+
+  <g class="r2">
+    <text x="24" y="92" font-size="9.5" letter-spacing="1.4" fill="#6D6A64">SECURITY</text>
+    <rect x="24" y="100" width="66" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="38" cy="115" r="3" fill="#6EA8FF"/><text x="48" y="119" font-size="11.5" fill="#F4F2EC">scapy</text>
+    <rect x="98" y="100" width="60" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="112" cy="115" r="3" fill="#E06C75"/><text x="122" y="119" font-size="11.5" fill="#F4F2EC">capa</text>
+    <rect x="166" y="100" width="84" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="180" cy="115" r="3" fill="#4A90D9"/><text x="190" y="119" font-size="11.5" fill="#F4F2EC">IntelOwl</text>
+    <rect x="258" y="100" width="96" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="272" cy="115" r="3" fill="#7FD09A"/><text x="282" y="119" font-size="11.5" fill="#F4F2EC">DefectDojo</text>
+    <rect x="362" y="100" width="60" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="376" cy="115" r="3" fill="#E8B44A"/><text x="386" y="119" font-size="11.5" fill="#F4F2EC">RPKI</text>
+  </g>
+
+  <g class="r3">
+    <text x="24" y="152" font-size="9.5" letter-spacing="1.4" fill="#6D6A64">ON-DEVICE ML</text>
+    <rect x="24" y="160" width="102" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="38" cy="175" r="3" fill="#8AB4F8"/><text x="48" y="179" font-size="11.5" fill="#F4F2EC">onnxruntime</text>
+    <rect x="134" y="160" width="66" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="148" cy="175" r="3" fill="#4B8BBE"/><text x="158" y="179" font-size="11.5" fill="#F4F2EC">numpy</text>
+    <rect x="208" y="160" width="72" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="222" cy="175" r="3" fill="#E8B44A"/><text x="232" y="179" font-size="11.5" fill="#F4F2EC">pandas</text>
+    <rect x="288" y="160" width="128" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="302" cy="175" r="3" fill="#E06C75"/><text x="312" y="179" font-size="11.5" fill="#F4F2EC">Qualcomm AI Hub</text>
+  </g>
+
+  <g class="r4">
+    <text x="24" y="212" font-size="9.5" letter-spacing="1.4" fill="#6D6A64">APPS &amp; TOOLS</text>
+    <rect x="24" y="220" width="66" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="38" cy="235" r="3" fill="#61DAFB"/><text x="48" y="239" font-size="11.5" fill="#F4F2EC">React</text>
+    <rect x="98" y="220" width="60" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="112" cy="235" r="3" fill="#A97BFF"/><text x="122" y="239" font-size="11.5" fill="#F4F2EC">Vite</text>
+    <rect x="166" y="220" width="128" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="180" cy="235" r="3" fill="#7FD09A"/><text x="190" y="239" font-size="11.5" fill="#F4F2EC">Jetpack Compose</text>
+    <rect x="302" y="220" width="54" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="316" cy="235" r="3" fill="#6EA8FF"/><text x="326" y="239" font-size="11.5" fill="#F4F2EC">WPF</text>
+    <rect x="364" y="220" width="78" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="378" cy="235" r="3" fill="#7FD09A"/><text x="388" y="239" font-size="11.5" fill="#F4F2EC">Node.js</text>
+    <rect x="450" y="220" width="54" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="464" cy="235" r="3" fill="#E06C75"/><text x="474" y="239" font-size="11.5" fill="#F4F2EC">Git</text>
+    <rect x="512" y="220" width="66" height="30" rx="8" fill="#0D0D0D" stroke="#232323"/><circle cx="526" cy="235" r="3" fill="#E8B44A"/><text x="536" y="239" font-size="11.5" fill="#F4F2EC">Linux</text>
+  </g>
+</svg>

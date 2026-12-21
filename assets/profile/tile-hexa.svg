@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="196" viewBox="0 0 423 196" role="img" aria-label="Hexa_Sentinel — BGP hijack console for Indian networks">
+  <title>Hexa_Sentinel — BGP hijack console for Indian networks</title>
+  <defs>
+    <clipPath id="c"><rect width="423" height="196" rx="12"/></clipPath>
+    <radialGradient id="glow"><stop offset="0" stop-color="#7FD09A" stop-opacity=".16"/><stop offset="1" stop-color="#7FD09A" stop-opacity="0"/></radialGradient>
+    <style>@keyframes f{from{opacity:0}to{opacity:1}}.g1{animation:f .6s ease both}.g2{animation:f .6s .12s ease both}.g3{animation:f .6s .24s ease both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="423" height="196" fill="#000000"/>
+    <ellipse cx="56" cy="26" rx="150" ry="95" fill="url(#glow)"/>
+  </g>
+  <rect x=".5" y=".5" width="422" height="195" rx="12" fill="none" stroke="#232323"/>
+  <g class="g1">
+    <rect x="20" y="20" width="36" height="36" rx="9" fill="#0D0D0D" stroke="#232323"/>
+    <g transform="translate(28 28)" fill="none" stroke="#7FD09A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 1.5 17.5 5.75v8.5L10 18.5 2.5 14.25v-8.5Z"/>
+      <circle cx="10" cy="10" r="2.2" fill="#7FD09A" stroke="none"/>
+      <path d="M10 10 14 6"/>
+    </g>
+  </g>
+  <g class="g2">
+    <text x="68" y="35" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F4F2EC">Hexa_Sentinel</text>
+    <text x="68" y="53" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#A8A59D">BGP hijack console · research prototype</text>
+    <text x="20" y="88" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#A8A59D">
+      <tspan x="20" dy="0">React and Vite dashboard on a live RIPE RIS feed filtered</tspan>
+      <tspan x="20" dy="18.5">to Indian ASNs. Blast radius simulator with Gao-Rexford</tspan>
+      <tspan x="20" dy="18.5">export rules, RPKI gap scanner, MANRS scorecard, and</tspan>
+      <tspan x="20" dy="18.5">generated ROA, RTBH and Flowspec configs.</tspan>
+    </text>
+  </g>
+  <g class="g3">
+    <rect x="20" y="160" width="88" height="24" rx="7" fill="#0F0F0F" stroke="#232323"/>
+    <text x="64" y="176" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#A8A59D">React · Vite</text>
+    <rect x="116" y="160" width="56" height="24" rx="7" fill="#0F0F0F" stroke="#232323"/>
+    <text x="144" y="176" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#A8A59D">scapy</text>
+    <rect x="180" y="160" width="50" height="24" rx="7" fill="#0F0F0F" stroke="#232323"/>
+    <text x="205" y="176" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#A8A59D">ONNX</text>
+    <rect x="238" y="160" width="74" height="24" rx="7" fill="#0F0F0F" stroke="#232323"/>
+    <text x="275" y="176" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#A8A59D">Llama 3.2</text>
+  </g>
+</svg>

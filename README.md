@@ -1,10 +1,24 @@
-<img src="./assets/banner.svg" width="100%" alt="Indraneel Rananaware. Security tooling that keeps its data on the machine that produced it. Pune, India." />
+<h1 align="center"><b>Security Tooling Engineer · Python</b></h1>
 
-Second-year B.Tech Computer Engineering student in Pune.
+<p align="center">
+Pune, India · B.Tech Computer Engineering · local-first security tooling
+</p>
 
-I build security tooling that keeps its data on the machine that produced it: Python for the analysis, Kotlin and C# when it has to run on a device.
+<p align="center">
+<a href="mailto:aurilxerxes001@gmail.com"><img src="./assets/buttons/contact.svg" alt="Contact me" /></a>
+<a href="https://github.com/xerxes0001"><img src="./assets/buttons/github.svg" alt="GitHub" /></a>
+<a href="https://nest.owasp.org/members/xerxes0001"><img src="./assets/buttons/owasp.svg" alt="OWASP" /></a>
+<a href="https://github.com/xerxes0001"><img src="./assets/buttons/divider.svg" alt="" /></a>
+<a href="https://github.com/xerxes0001"><img src="https://komarev.com/ghpvc/?username=xerxes0001&amp;label=Profile+views&amp;color=232323&amp;labelColor=F4F2EC&amp;style=flat-square" height="28" alt="Profile views" /></a>
+</p>
 
-<img src="./assets/section-open-source.svg" width="100%" alt="01 Open source" />
+Second-year B.Tech Computer Engineering student in Pune. I build security tooling that keeps its data on the machine that produced it: Python for the analysis, Kotlin and C# when it has to run on a device.
+
+<p align="center">
+<img align="top" src="./assets/profile/tab-open-source.svg" width="100%" alt="Open source" />
+<a href="https://github.com/OWASP/legacy2mcp"><img align="top" src="./assets/profile/tile-owasp.svg" width="423" alt="OWASP legacy2mcp — merged Salesforce connection guide and server-action entry points" /></a><a href="https://github.com/DefectDojo/django-DefectDojo"><img align="top" src="./assets/profile/tile-defectdojo.svg" width="423" alt="DefectDojo — upstream security fixes" /></a>
+<a href="https://github.com/intelowlproject/IntelOwl"><img align="top" src="./assets/profile/tile-intelowl.svg" width="423" alt="IntelOwl — threat intel fixes" /></a><a href="https://github.com/fastify/fastify"><img align="top" src="./assets/profile/tile-runtime.svg" width="423" alt="Runtime patches in fastify, Hypothesis and capa-rules" /></a>
+</p>
 
 | Project | Change | State |
 | --- | --- | --- |
@@ -42,14 +56,17 @@ legacy2mcp v0.9.0 shipped on 20 December with that broker in it: 1,625 lines add
 
 The Salesforce guide is the one that landed hardest: the maintainer who merged it called it "the most honest connection guide we have", and its two gaps became [#240](https://github.com/OWASP/legacy2mcp/issues/240) and [#241](https://github.com/OWASP/legacy2mcp/issues/241). The server-action work leaves `path` unset instead of inventing a URL, since a server action has none. Also filed: OWASP Nest [#6169](https://github.com/OWASP/Nest/issues/6169), `/api/v0/projects/` returning 500 for projects with no source timestamps.
 
-<img src="./assets/section-projects.svg" width="100%" alt="02 Projects" />
+<p align="center">
+<img align="top" src="./assets/profile/tab-stack.svg" width="100%" alt="Tech stack" />
+<img align="top" src="./assets/profile/skills.svg" width="100%" alt="Python, TypeScript, JavaScript, Kotlin, C#, SQL; scapy, capa, IntelOwl, DefectDojo, RPKI; onnxruntime, numpy, pandas, Qualcomm AI Hub; React, Vite, Jetpack Compose, WPF, Node.js, Git, Linux" />
+</p>
 
-<a href="https://github.com/xerxes0001/Hexa_Sentinel"><img src="./assets/card-hexa-sentinel.svg" width="100%" alt="BGP hijack console for Indian networks, with a local detection pipeline behind it. JavaScript, MIT, research prototype." /></a>
-<a href="https://github.com/xerxes0001/Krane"><img src="./assets/card-krane.svg" width="100%" alt="One clipboard across phone and PC: Android, Windows and a relay you host yourself. Kotlin, C#, Node, version 0.3.1." /></a>
-<a href="https://github.com/xerxes0001/Sentinel-X"><img src="./assets/card-sentinel-x.svg" width="100%" alt="Privacy-first Android scanner for Android 10 and newer. Kotlin, Gradle, design stage." /></a>
-<a href="https://github.com/xerxes0001/BIScuits"><img src="./assets/card-biscuits.svg" width="100%" alt="Searchable index of 36,006 Indian Standards, offline in one SQLite file. Python, Flask, SQLite FTS5." /></a>
-<a href="https://github.com/xerxes0001/landfall"><img src="./assets/card-landfall.svg" width="100%" alt="Answers whether a stranger's pull request will land, from 90 days of a repository's history. Python, MIT, version 0.1.0." /></a>
-<a href="https://github.com/xerxes0001/shelfpedia"><img src="./assets/card-shelfpedia.svg" width="100%" alt="Kiwix Android, renamed and republished, with its accessibility gaps closed. Kotlin, GPL-3.0, a fork of Kiwix." /></a>
+Python (FastAPI, scapy, onnxruntime, numpy, pandas), JavaScript with React and Vite, Kotlin and Jetpack Compose, C# and WPF, Node.
+
+<p align="center">
+<img align="top" src="./assets/profile/tab-projects.svg" width="100%" alt="Projects" />
+<a href="https://github.com/xerxes0001/Hexa_Sentinel"><img align="top" src="./assets/profile/tile-hexa.svg" width="423" alt="Hexa_Sentinel — BGP hijack console for Indian networks" /></a><a href="https://github.com/xerxes0001/Krane"><img align="top" src="./assets/profile/tile-krane.svg" width="423" alt="Krane — one clipboard across phone and PC" /></a>
+</p>
 
 **[Hexa_Sentinel](https://github.com/xerxes0001/Hexa_Sentinel)**: a BGP hijack console for Indian networks, with a local detection pipeline behind it.
 
@@ -104,21 +121,13 @@ Version 0.1.0, MIT, Python 3.11+. Phase 3 only: one JSON document per repository
 
 Eleven files differ from kiwix-android's main branch, 45 lines added and 144 removed, most of the removals the upstream README replaced with a shorter one. The rest is upstream: 233 Kotlin test files and three GitHub workflows come with the fork, and nothing beyond the rename and those four accessibility edits has been changed.
 
-<img src="./assets/section-stack.svg" width="100%" alt="03 Stack" />
-
-<img src="./assets/stack.svg" width="100%" alt="Python, FastAPI, scapy, onnxruntime, numpy, pandas, SQLite; JavaScript, React, Vite; Kotlin and Jetpack Compose; C#, WPF; Node." />
-
-Python (FastAPI, scapy, onnxruntime, numpy, pandas), JavaScript with React and Vite, Kotlin and Jetpack Compose, C# and WPF, Node.
-
-<img src="./assets/section-contact.svg" width="100%" alt="04 Contact" />
+<p align="center">
+<img align="top" src="./assets/profile/tab-contact.svg" width="100%" alt="Contact" />
+<a href="mailto:aurilxerxes001@gmail.com"><img align="top" src="./assets/profile/contact-email.svg" width="209" alt="Email: aurilxerxes001@gmail.com" /></a><a href="https://github.com/xerxes0001"><img align="top" src="./assets/profile/contact-github.svg" width="209" alt="GitHub: @xerxes0001" /></a><a href="https://nest.owasp.org/members/xerxes0001"><img align="top" src="./assets/profile/contact-owasp.svg" width="209" alt="OWASP: Nest member profile" /></a><a href="https://github.com/xerxes0001?tab=repositories"><img align="top" src="./assets/profile/contact-repos.svg" width="214" alt="Repositories: browse all public repos" /></a>
+</p>
 
 Open an issue on any repo above, or comment on one of those pull requests.
 
 <p align="center">
-<a href="https://github.com/xerxes0001?tab=repositories"><img src="./assets/btn-repositories.svg" width="280" alt="Repositories" /></a>
-&nbsp;&nbsp;
-<a href="https://github.com/pulls?q=is%3Apr+author%3Axerxes0001"><img src="./assets/btn-pull-requests.svg" width="280" alt="Pull requests" /></a>
+<a href="https://github.com/xerxes0001?tab=repositories">All of my repositories</a> &nbsp;&middot;&nbsp; <a href="https://github.com/pulls?q=is%3Apr+author%3Axerxes0001">All of my pull requests</a>
 </p>
-
-<img src="./assets/footer.svg" width="100%" alt="Indraneel Rananaware, github.com/xerxes0001" />
-

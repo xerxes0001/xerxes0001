@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="40" viewBox="0 0 846 40" role="img" aria-label="Projects">
+  <title>Projects</title>
+  <path d="M361 40Q373 40 373 28V18Q373 8 383 8H463Q473 8 473 18V28Q473 40 485 40Z" fill="#000000"/>
+  <path d="M361 40Q373 40 373 28V18Q373 8 383 8H463Q473 8 473 18V28Q473 40 485 40" fill="none" stroke="#232323"/>
+  <text x="423" y="29" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F4F2EC">Projects</text>
+</svg>

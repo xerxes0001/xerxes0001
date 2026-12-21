@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="40" viewBox="0 0 846 40" role="img" aria-label="Contact">
+  <title>Contact</title>
+  <path d="M365 40Q377 40 377 28V18Q377 8 387 8H459Q469 8 469 18V28Q469 40 481 40Z" fill="#000000"/>
+  <path d="M365 40Q377 40 377 28V18Q377 8 387 8H459Q469 8 469 18V28Q469 40 481 40" fill="none" stroke="#232323"/>
+  <text x="423" y="29" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F4F2EC">Contact</text>
+</svg>

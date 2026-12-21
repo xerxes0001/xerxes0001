@@ -14,8 +14,6 @@ Pune, India · B.Tech Computer Engineering · local-first security tooling
 
 Second-year B.Tech Computer Engineering student in Pune. I build security tooling that keeps its data on the machine that produced it: Python for the analysis, Kotlin and C# when it has to run on a device.
 
-<img src="./assets/profile/stats.svg" width="100%" alt="12 merged pull requests across 6 projects; 55 percent of closed pull requests merged" />
-
 <p align="center">
 <img align="top" src="./assets/profile/tab-open-source.svg" width="100%" alt="Open source" />
 <a href="https://github.com/OWASP/legacy2mcp"><img align="top" src="./assets/profile/tile-owasp.svg" width="415" alt="OWASP legacy2mcp — merged Salesforce connection guide and server-action entry points" /></a><a href="https://github.com/DefectDojo/django-DefectDojo"><img align="top" src="./assets/profile/tile-defectdojo.svg" width="415" alt="DefectDojo — upstream security fixes" /></a>
@@ -124,6 +122,8 @@ Version 0.1.0, MIT, Python 3.11+. Phase 3 only: one JSON document per repository
 - The rename follows the app name into the places it is stored or shown: the search widget text, the on-device ZIM folder and the exported media path, the preferences default, and the file-provider check, which now matches `context.packageName` instead of the old hardcoded authority.
 
 Eleven files differ from kiwix-android's main branch, 45 lines added and 144 removed, most of the removals the upstream README replaced with a shorter one. The rest is upstream: 233 Kotlin test files and three GitHub workflows come with the fork, and nothing beyond the rename and those four accessibility edits has been changed.
+
+<img src="./assets/profile/stats.svg" width="100%" alt="12 merged pull requests across 6 projects; 55 percent of closed pull requests merged" />
 
 <p align="center">
 <img align="top" src="./assets/profile/tab-contact.svg" width="100%" alt="Contact" />

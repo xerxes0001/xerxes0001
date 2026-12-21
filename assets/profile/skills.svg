@@ -6,13 +6,13 @@
     <style>
       @keyframes f{from{opacity:0}to{opacity:1}}
       .r1{animation:f .6s ease both}.r2{animation:f .6s .1s ease both}.r3{animation:f .6s .2s ease both}.r4{animation:f .6s .3s ease both}
-      @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+      
       text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
-    </style>
-  </defs>
+    @keyframes breathe{0%,100%{opacity:.45}50%{opacity:1}}.glow{animation:breathe 7s ease-in-out 5.4s infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".055"/><stop offset=".55" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs>
   <g clip-path="url(#c)">
     <rect width="846" height="272" fill="#000000"/>
-    <ellipse cx="423" cy="0" rx="380" ry="140" fill="url(#glow)"/>
+    <ellipse cx="423" cy="0" rx="380" ry="140" fill="url(#glow)" class="glow"/><rect width="100%" height="100%" fill="url(#sheen)"/><rect width="100%" height="100%" filter="url(#grain)" opacity=".055"/>
   </g>
   <rect x=".5" y=".5" width="845" height="271" rx="12" fill="none" stroke="#232323"/>
 

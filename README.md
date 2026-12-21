@@ -14,6 +14,8 @@ Pune, India · B.Tech Computer Engineering · local-first security tooling
 
 Second-year B.Tech Computer Engineering student in Pune. I build security tooling that keeps its data on the machine that produced it: Python for the analysis, Kotlin and C# when it has to run on a device.
 
+<img src="./assets/profile/stats.svg" width="100%" alt="12 merged pull requests across 6 projects; 55 percent of closed pull requests merged" />
+
 <p align="center">
 <img align="top" src="./assets/profile/tab-open-source.svg" width="100%" alt="Open source" />
 <a href="https://github.com/OWASP/legacy2mcp"><img align="top" src="./assets/profile/tile-owasp.svg" width="415" alt="OWASP legacy2mcp — merged Salesforce connection guide and server-action entry points" /></a><a href="https://github.com/DefectDojo/django-DefectDojo"><img align="top" src="./assets/profile/tile-defectdojo.svg" width="415" alt="DefectDojo — upstream security fixes" /></a>

@@ -72,6 +72,14 @@ Python (FastAPI, scapy, onnxruntime, numpy, pandas), JavaScript with React and V
 <a href="https://github.com/xerxes0001/landfall"><img align="top" src="./assets/profile/tile-landfall.svg" width="415" alt="landfall — whether a stranger's pull request will land" /></a><a href="https://github.com/xerxes0001/shelfpedia"><img align="top" src="./assets/profile/tile-shelfpedia.svg" width="415" alt="shelfpedia — Kiwix Android, offline ZIM reader" /></a>
 </p>
 
+**[OpenCode Desktop](https://github.com/xerxes0001/opencode-desktop)**: an unofficial, clean-room, browser-first desktop client for OpenCode 2 servers, built with React, TypeScript and Vite.
+
+- Runtime server profiles with pairing-code paste or manual address/username/password entry, probe-before-save and a saved-server switcher; no real server address or password is bundled or hardcoded.
+- Home and All conversations with search, running-session filtering and inline decision cards; conversation view with SSE streaming assistant text and reasoning, Markdown, tool and shell cards, Stop/steer/queue, offline sends, rename/delete and jump-to-latest.
+- Requests hub for permissions and dynamic forms (Allow once, Always allow with confirmation, Reject, sheet/full-screen form renderer), and Changes review with file list, unified/split diffs, viewed state, local comments, patch copy, ask-about-file and sending review comments.
+- Desktop additions: keyboard shortcuts (`/`, `Ctrl/Cmd+K`, `↑/↓`, `Esc`, composer Enter/Shift+Enter/Ctrl/Cmd+Enter), opt-in browser notifications when the tab is unfocused, and per-conversation draft plus attachment persistence with a visible 2 MB per-draft budget warning.
+- Searchable settings hub with agent/conversation defaults, Graphite light/dark appearance, model picker with thinking variants, notification preferences and an honest voice-unavailable screen; 149 Vitest tests across 21 files. The browser build is the verified target and a Tauri 2 wrapper config is included for packaging later; packaging, background checks and voice capture are deferred.
+
 **[Hexa_Sentinel](https://github.com/xerxes0001/Hexa_Sentinel)**: a BGP hijack console for Indian networks, with a local detection pipeline behind it.
 
 - React and Vite dashboard on a live RIPE RIS WebSocket feed filtered to Indian ASNs; incident confidence is scored from BGP signals (path length, prepends, communities).

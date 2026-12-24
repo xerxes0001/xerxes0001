@@ -27,9 +27,10 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#247](https://github.com/OWASP/legacy2mcp/pull/247) server action identity, and the whole directive prologue read | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#254](https://github.com/OWASP/legacy2mcp/pull/254) nine write verbs added to the write-verb prefix list, part 1 of #241 | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#273](https://github.com/OWASP/legacy2mcp/pull/273) IBM MQ as a second broker on the `queue` adapter: read-only `browse_<queue>`, opt-in `put_<queue>` | landed via #274 |
-| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#280](https://github.com/OWASP/legacy2mcp/pull/280) a Ruby analyzer for Rails and Sinatra: `routes.rb` and Sinatra verbs, `before_action` auth, ActiveRecord and Sidekiq effects | merged via #285 |
-| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#282](https://github.com/OWASP/legacy2mcp/pull/282) a Scala analyzer for Play, Akka HTTP and Pekko: `conf/routes` and the directive DSL, action builders as auth, Slick and Doobie effects | merged via #285 |
+| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#280](https://github.com/OWASP/legacy2mcp/pull/280) a Ruby analyzer for Rails and Sinatra: `routes.rb` and Sinatra verbs, `before_action` auth, ActiveRecord and Sidekiq effects (merged in the #285 batch) | merged |
+| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#282](https://github.com/OWASP/legacy2mcp/pull/282) a Scala analyzer for Play, Akka HTTP and Pekko: `conf/routes` and the directive DSL, action builders as auth, Slick and Doobie effects (merged in the #285 batch) | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#286](https://github.com/OWASP/legacy2mcp/pull/286) a Perl analyzer for CGI, Mojolicious, Dancer2 and Catalyst: routes, request inputs, DBI/DBIx::Class, HTTP, email, file and auth effects | merged |
+| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#301](https://github.com/OWASP/legacy2mcp/pull/301) a ColdFusion analyzer for CFML pages and components: a tag scanner for `.cfm` templates and remote `<cffunction>` methods, a second scanner for `<cfscript>` blocks and script-written components, and ColdBox handler actions | merged |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17227](https://github.com/DefectDojo/django-DefectDojo/pull/17227) a malformed XML report answers 400, not 500 | merged |
 | [bat](https://github.com/sharkdp/bat) | [#4252](https://github.com/sharkdp/bat/pull/4252) bound the tab placeholder by the terminal width, ending a `--tabs` OOM | merged |
 | [detekt](https://github.com/detekt/detekt) | [#10018](https://github.com/detekt/detekt/pull/10018) `MayBeConstant` stops reporting vals that cannot legally be `const` | merged |
@@ -38,6 +39,9 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | [#3267](https://github.com/OWASP/CheatSheetSeries/pull/3267) the AI agent security examples import what they use and call `datetime.now(timezone.utc)` instead of `utcnow()` | merged |
 | [HSF/phoenix](https://github.com/HSF/phoenix) | [#1111](https://github.com/HSF/phoenix/pull/1111) the 3D distance overlay gets its canvas on first use, sized to the viewport | merged |
 | [HSF/phoenix](https://github.com/HSF/phoenix) | [#1128](https://github.com/HSF/phoenix/pull/1128) a track keeps its default chi2 and dof when JiveXML omits them | merged |
+| [HSF/phoenix](https://github.com/HSF/phoenix) | [#1156](https://github.com/HSF/phoenix/pull/1156) the JiveXML loader reads the `TILE` calorimeter cell collection under its own element name, so Tile cells stop being dropped | merged |
+| [HSF/phoenix](https://github.com/HSF/phoenix) | [#1160](https://github.com/HSF/phoenix/pull/1160) a collection's cut ranges are widened to the values they are applied to, so a cut never hides objects behind a bound the slider cannot reach | merged |
+| [CERT-Polska/Artemis](https://github.com/CERT-Polska/Artemis) | [#3737](https://github.com/CERT-Polska/Artemis/pull/3737) `subdomain_enumeration` applies its wildcard filter only when a wildcard exists and keeps names with no A record, so dangling CNAMEs reach the DNS detector | merged |
 | [accordproject/template-engine](https://github.com/accordproject/template-engine) | [#266](https://github.com/accordproject/template-engine/pull/266) numbers drafted as text use the generation locale, not always Indian English | open |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17228](https://github.com/DefectDojo/django-DefectDojo/pull/17228) CyberWatch CVEs imported with their affected products | open |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17229](https://github.com/DefectDojo/django-DefectDojo/pull/17229) a reimport refreshes the matched finding's occurrence count | open |
@@ -49,10 +53,12 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [axios](https://github.com/axios/axios) | [#11576](https://github.com/axios/axios/pull/11576) keep `error.toJSON()` working when a config getter throws | open |
 | [fastify](https://github.com/fastify/fastify) | [#7400](https://github.com/fastify/fastify/pull/7400) send SharedArrayBuffer-backed TypedArrays as binary | open |
 | [Scrapling](https://github.com/D4Vinci/Scrapling) | [#631](https://github.com/D4Vinci/Scrapling/pull/631) match `allowed_domains` by host, not netloc, so a port is allowed | open |
-| [Hypothesis](https://github.com/HypothesisWorks/hypothesis) | [#5058](https://github.com/HypothesisWorks/hypothesis/pull/5058) tear down explain-phase monitoring when the last tracer exits | open |
 | [capa-rules](https://github.com/mandiant/capa-rules) | [#1229](https://github.com/mandiant/capa-rules/pull/1229) stop reading PNG IDAT chunks as IDA references | open |
-| [CircuitVerse/cv-frontend-vue](https://github.com/CircuitVerse/cv-frontend-vue) | [#1699](https://github.com/CircuitVerse/cv-frontend-vue/pull/1699) two `vue-tsc` errors in the shortcut dialog: `closest` called on an `EventTarget`, and a ref typed as `HTMLInputElement` | open |
+| [Hypothesis](https://github.com/HypothesisWorks/hypothesis) | [#5058](https://github.com/HypothesisWorks/hypothesis/pull/5058) tear down explain-phase monitoring when the last tracer exits | closed, not merged |
+| [CircuitVerse/cv-frontend-vue](https://github.com/CircuitVerse/cv-frontend-vue) | [#1699](https://github.com/CircuitVerse/cv-frontend-vue/pull/1699) two `vue-tsc` errors in the shortcut dialog: `closest` called on an `EventTarget`, and a ref typed as `HTMLInputElement` | closed, not merged |
 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | [#17688](https://github.com/stdlib-js/stdlib/pull/17688) `fs/read-file-list` builds its results with an array literal, ending the `no-new-array` lint error | closed, not merged |
+
+States checked 25 December 2026. That is 20 merged changes across 8 projects: 19 pull requests merged directly, plus #273, closed when its commits were carried into #274; 20 of the 33 closed upstream pull requests were merged (61%), and 48 pull requests are open.
 
 legacy2mcp v0.9.0 shipped on 20 December with that broker in it: 1,625 lines added across 15 files, 36 tests over a fake `pymqi` that records every MQI call. The project's README now lists me among its contributors.
 
@@ -117,14 +123,16 @@ Nothing in the tree has been built, run or tested, and no test count, model or A
 
 Snapshot taken 20 December 2026. The public endpoints expose no scope, ICS code or price, so search covers number, title and committee only, and the conversational assistant the problem statement asks for is roadmap, not built.
 
-**[landfall](https://github.com/xerxes0001/landfall)**: a CLI that answers whether a stranger's pull request will land, from 90 days of a repository's own PR history.
+**[landfall](https://github.com/xerxes0001/landfall)**: a CLI and local web app that answers whether a stranger's pull request will land, from 90 days of a repository's own PR history. The static build is live at [xerxes0001.github.io/landfall](https://xerxes0001.github.io/landfall/).
 
 - Four signals per repository: newcomer landings (distinct authors whose first ever merged PR landed inside the window, as a share of merged human PRs), their median and p90 open-to-merge time, the project's claim gate (`none`, `comment_claim`, `assignment_required`, `checkbox_acknowledgement`, `maintainer_invite_only` or `unclear`) with the step a newcomer should actually take, and the project's stated position on AI-assisted contributions with a quote checked as a substring of the file it cites.
 - The newcomer test is one dated question per author: did this author merge anything in this repository before the window opened. Bot PRs are excluded from the numerator and the denominator, and deleted accounts stay in the denominator as `ghost_authors` without ever counting as newcomers.
 - Two schema-constrained classifiers query a local Ollama model, `llama3.2:3b` by default: an unverified quote is dropped, invalid JSON gets one repair turn, and a deterministic heuristic takes over when the model is missing, marking the report `degraded` and exiting 2. Validated model output and fetched file blobs are cached in `.landfall/cache.db`.
-- 133 test functions across 15 modules, sockets disabled for the whole suite and HTTP behind mock transports, run on Python 3.11, 3.12 and 3.13 in CI.
+- `landfall serve` puts the same pipeline behind a standard-library `ThreadingHTTPServer` and a responsive, installable PWA shell with no build step: analyse any `owner/repo` with window, anonymous, refresh and skip-model options, browse saved reports, manage the watchlist, copy JSON or share a deep link. The token stays server-side and never reaches the page; POST routes require a same-origin `Origin` header and JSON bodies are capped at 64 KiB. `--host 0.0.0.0` prints the LAN URL for a phone on the same Wi-Fi, and `scripts/serve-termux.sh` runs it on Android under Termux.
+- `landfall batch` runs repositories from arguments, a file or the watchlist and continues past failures (exit 0 complete, 2 degraded, 1 failed); `landfall site` exports saved reports as a read-only static PWA. `.github/workflows/pages.yml` deploys that export to GitHub Pages on push, a weekly schedule and `workflow_dispatch` from GitHub Mobile, refreshing reports live only when the optional `LANDFALL_GITHUB_TOKEN` secret is set.
+- 206 test functions across 21 modules (270 tests), sockets disabled for the whole suite, HTTP behind mock transports and the web app bound to a real `127.0.0.1` server, run on Python 3.11, 3.12 and 3.13 in CI.
 
-Version 0.1.0, MIT, Python 3.11+. Phase 3 only: one JSON document per repository, with the score refinements, the HTML page, the batch command and the watchlist still listed as later work.
+Version 0.2.0, MIT, Python 3.11+. The GitHub Pages build is a read-only snapshot of the committed reports in `snapshots/`; live analyses run on the laptop or in Termux, where the token lives in `.env`.
 
 **[shelfpedia](https://github.com/xerxes0001/shelfpedia)**: Kiwix Android, renamed and republished as ShelfPedia, an offline reader for ZIM archives, with the accessibility gaps in its search widget and its truncated section headers closed.
 
@@ -134,7 +142,7 @@ Version 0.1.0, MIT, Python 3.11+. Phase 3 only: one JSON document per repository
 
 Eleven files differ from kiwix-android's main branch, 45 lines added and 144 removed, most of the removals the upstream README replaced with a shorter one. The rest is upstream: 233 Kotlin test files and three GitHub workflows come with the fork, and nothing beyond the rename and those four accessibility edits has been changed.
 
-<img src="./assets/profile/stats.svg" width="100%" alt="12 merged pull requests across 6 projects; 55 percent of closed pull requests merged" />
+<img src="./assets/profile/stats.svg" width="100%" alt="20 merged pull requests across 8 projects; 61 percent of closed pull requests merged" />
 
 <p align="center">
 <img align="top" src="./assets/profile/tab-contact.svg" width="100%" alt="Contact" />

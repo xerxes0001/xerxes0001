@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="831" height="118" viewBox="0 0 831 118" role="img" aria-label="12 merged pull requests across 6 projects; 55 percent of closed pull requests merged">
-<title>12 merged pull requests across 6 projects</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="831" height="118" viewBox="0 0 831 118" role="img" aria-label="20 merged pull requests across 8 projects; 61 percent of closed pull requests merged">
+<title>20 merged pull requests across 8 projects</title>
 <rect width="831" height="118" rx="12" fill="#000000"/>
 <rect x="0.5" y="0.5" width="830" height="117" rx="12" fill="none" stroke="#1B1B1B"/>
-<text x="138.5" y="38" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#F4F2EC">12</text>
+<text x="138.5" y="38" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#F4F2EC">20</text>
 <text x="138.5" y="55" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9A9790">merged pull requests</text>
-<text x="415.5" y="38" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#F4F2EC">6</text>
+<text x="415.5" y="38" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#F4F2EC">8</text>
 <text x="415.5" y="55" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9A9790">projects merged into</text>
-<text x="692.5" y="38" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#F4F2EC">55%</text>
+<text x="692.5" y="38" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#F4F2EC">61%</text>
 <text x="692.5" y="55" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#9A9790">of closed PRs merged</text>
 <line x1="277.0" y1="20" x2="277.0" y2="46" stroke="#191919" stroke-width="1"/>
 <line x1="554.0" y1="20" x2="554.0" y2="46" stroke="#191919" stroke-width="1"/>

@@ -142,6 +142,25 @@ Version 0.2.0, MIT, Python 3.11+. The GitHub Pages build is a read-only snapshot
 
 Eleven files differ from kiwix-android's main branch, 45 lines added and 144 removed, most of the removals the upstream README replaced with a shorter one. The rest is upstream: 233 Kotlin test files and three GitHub workflows come with the fork, and nothing beyond the rename and those four accessibility edits has been changed.
 
+<p align="center">
+<img align="top" src="./assets/profile/tab-hardware.svg" width="100%" alt="Hardware Projects" />
+<a href="https://github.com/xerxes0001/Zamasu"><img src="./assets/hardware/zamasu-banner.png" width="100%" alt="ZAMASU — Camera-Guided 12 V Auto-Fire Foam-Dart Turret" /></a>
+</p>
+
+**[ZAMASU](https://github.com/xerxes0001/Zamasu)**: a camera-guided, 12 V automatic-firing foam-dart turret built as a public hardware design package — editable CadQuery CAD, printable STLs and an assembly STEP, ESP32 controller firmware, a laptop vision/PID host, and a hardware-first safety interlock architecture.
+
+- **Mechanical package:** 10 unique printed PETG parts (13 pieces with duplicates) modeled around the 26-item component list; 10 printable STL exports (plus a non-print preview), 10 per-part STEP files, full `step/zamasu_assembly.step`, BOM, print guide and assembly guide. Static CAD envelope is **200.1 × 222.1 × 294.5 mm** inside a **250 × 250 × 300 mm** hard envelope; tilt sweep reaches **245.3 mm (Y) × 295.6 mm (Z)** at −10°.
+- **Motion & vision:** the laptop host handles camera detection, HSV target masking, PID aiming, lock dwell and fire policy over USB serial; ESP32 firmware owns pan/tilt limits (**pan ±120°, tilt ±10°**), trigger timing and watchdog; two Feetech STS3215 servos drive the pan/tilt axis.
+- **Trigger & fire interlocks:** an MG90S-class servo sits on an integrated right-cradle shelf (**8.1 mm** clear of the blaster reference envelope) and pulls the trigger over a 2 mm Bowden cable; the real trigger location is only estimated near **Y ≈ 0, Z ≈ 183 mm** (Bowden sheath, clevis, guard stop and return spring are not modeled). A separate opto-isolated fire-enable stage gates **blaster drive power only**; the MG90S sits on its own fused **5 V BEC (≥ 2 A)** switched by the hardware E-stop/contactor.
+- **Safety chain:** the independent hardware E-stop/contactor removes the **12 V servo bus, the 5 V MG90S BEC and the blaster supply — including a separate blaster pack**. Firmware SAFE/FAULT or heartbeat loss leaves the trigger servo powered for active release; the unpowered fail-safe direction is explicitly caveated and must be mechanically verified (add a return spring or spring-return actuator if needed).
+- **Documentation & atlas:** [README](https://github.com/xerxes0001/Zamasu#readme) · [Visual Gallery](https://github.com/xerxes0001/Zamasu/blob/main/docs/GALLERY.md) · [Auto-Fire Design](https://github.com/xerxes0001/Zamasu/blob/main/docs/AUTOFIRE.md) · [Safety & Wiring](https://github.com/xerxes0001/Zamasu/blob/main/docs/SAFETY.md) · [CAD Design](https://github.com/xerxes0001/Zamasu/blob/main/docs/DESIGN.md) · [BOM](https://github.com/xerxes0001/Zamasu/blob/main/docs/BOM.md) · [Brand System](https://github.com/xerxes0001/Zamasu/blob/main/docs/BRAND.md). Every image is a CAD-derived render or diagram from the repository's own geometry/data — no physical photographs.
+
+| Hardware project | Stack & evidence |
+| --- | --- |
+| **ZAMASU** — camera-guided 12 V auto-fire foam-dart turret | **CAD:** CadQuery · STL / STEP · CAD-derived CPU renders<br>**Control:** ESP32 firmware · Python laptop host · OpenCV target path · serial protocol<br>**Safety:** hardware E-stop/contactor · opto-isolated fire-enable · separate fused MG90S 5 V BEC<br>**Checks:** CAD self-check passes · 7 protocol tests + 12 host-logic tests pass |
+
+**Verification state:** the CAD self-check and host protocol/logic tests are reproducible in the repository (`verification.json`), but the ESP32 firmware is not yet compiled, flashed or bench-tested here, the live camera/OpenCV/pyserial/threads/preview host path is not run, and the physical trigger/Bowden/MG90S/BEC/fire-enable/E-stop/contactor/fuse/TTL hardware remains unverified. Treat the package as an editable design with explicit open commissioning gates, not a tested firing device.
+
 <img src="./assets/profile/stats.svg" width="100%" alt="20 merged pull requests across 8 projects; 61 percent of closed pull requests merged" />
 
 <p align="center">

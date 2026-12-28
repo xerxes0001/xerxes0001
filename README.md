@@ -39,10 +39,17 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | [#3267](https://github.com/OWASP/CheatSheetSeries/pull/3267) the AI agent security examples import what they use and call `datetime.now(timezone.utc)` instead of `utcnow()` | merged |
 | [HSF/phoenix](https://github.com/HSF/phoenix) | [#1111](https://github.com/HSF/phoenix/pull/1111) the 3D distance overlay gets its canvas on first use, sized to the viewport | merged |
 | [HSF/phoenix](https://github.com/HSF/phoenix) | [#1128](https://github.com/HSF/phoenix/pull/1128) a track keeps its default chi2 and dof when JiveXML omits them | merged |
+| [HSF/phoenix](https://github.com/HSF/phoenix) | [#1154](https://github.com/HSF/phoenix/pull/1154) JiveXML electron, muon and photon energies are converted to MeV, like every other energy in the event data | merged |
 | [HSF/phoenix](https://github.com/HSF/phoenix) | [#1156](https://github.com/HSF/phoenix/pull/1156) the JiveXML loader reads the `TILE` calorimeter cell collection under its own element name, so Tile cells stop being dropped | merged |
+| [HSF/phoenix](https://github.com/HSF/phoenix) | [#1158](https://github.com/HSF/phoenix/pull/1158) JiveXML calorimeter cell energies are converted to MeV, like every other energy in the event data | merged |
 | [HSF/phoenix](https://github.com/HSF/phoenix) | [#1160](https://github.com/HSF/phoenix/pull/1160) a collection's cut ranges are widened to the values they are applied to, so a cut never hides objects behind a bound the slider cannot reach | merged |
+| [HSF/phoenix](https://github.com/HSF/phoenix) | [#1162](https://github.com/HSF/phoenix/pull/1162) JiveXML MET is converted to MeV so the panel shows 42.6 GeV instead of 0.0, and the drawn line keeps the length it had in GeV | merged |
 | [HSF/phoenix](https://github.com/HSF/phoenix) | [#1195](https://github.com/HSF/phoenix/pull/1195) `event-summary` gets behaviour tests: collection counts, metadata key precedence, and the MET magnitude with its fallbacks | merged |
+| [CERT-Polska/Artemis](https://github.com/CERT-Polska/Artemis) | [#3736](https://github.com/CERT-Polska/Artemis/pull/3736) the task detail page links to its parent task by UID | merged |
 | [CERT-Polska/Artemis](https://github.com/CERT-Polska/Artemis) | [#3737](https://github.com/CERT-Polska/Artemis/pull/3737) `subdomain_enumeration` applies its wildcard filter only when a wildcard exists and keeps names with no A record, so dangling CNAMEs reach the DNS detector | merged |
+| [DevSecOps Maturity Model](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-custom) | [#3](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-custom/pull/3) YAML generation works end to end: Dockerfile, README and example data | merged |
+| [DevSecOps Maturity Model](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-data) | [#88](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-data/pull/88) YAML generation exits non-zero when validation fails | merged |
+| [DevSecOps Maturity Model](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-data) | [#89](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-data/pull/89) Checkov and KICS IaC scanners added to the cloud configuration activity | merged |
 | [accordproject/template-engine](https://github.com/accordproject/template-engine) | [#266](https://github.com/accordproject/template-engine/pull/266) numbers drafted as text use the generation locale, not always Indian English | open |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17228](https://github.com/DefectDojo/django-DefectDojo/pull/17228) CyberWatch CVEs imported with their affected products | open |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17229](https://github.com/DefectDojo/django-DefectDojo/pull/17229) a reimport refreshes the matched finding's occurrence count | open |
@@ -53,13 +60,13 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4262](https://github.com/intelowlproject/IntelOwl/pull/4262) an evaluation on a hash can be saved: `signatures` is read-only | open |
 | [axios](https://github.com/axios/axios) | [#11576](https://github.com/axios/axios/pull/11576) keep `error.toJSON()` working when a config getter throws | open |
 | [fastify](https://github.com/fastify/fastify) | [#7400](https://github.com/fastify/fastify/pull/7400) send SharedArrayBuffer-backed TypedArrays as binary | open |
-| [Scrapling](https://github.com/D4Vinci/Scrapling) | [#631](https://github.com/D4Vinci/Scrapling/pull/631) match `allowed_domains` by host, not netloc, so a port is allowed | open |
+| [Scrapling](https://github.com/D4Vinci/Scrapling) | [#631](https://github.com/D4Vinci/Scrapling/pull/631) match `allowed_domains` by host, not netloc, so a port is allowed | closed, not merged |
 | [capa-rules](https://github.com/mandiant/capa-rules) | [#1229](https://github.com/mandiant/capa-rules/pull/1229) stop reading PNG IDAT chunks as IDA references | open |
 | [Hypothesis](https://github.com/HypothesisWorks/hypothesis) | [#5058](https://github.com/HypothesisWorks/hypothesis/pull/5058) tear down explain-phase monitoring when the last tracer exits | closed, not merged |
 | [CircuitVerse/cv-frontend-vue](https://github.com/CircuitVerse/cv-frontend-vue) | [#1699](https://github.com/CircuitVerse/cv-frontend-vue/pull/1699) two `vue-tsc` errors in the shortcut dialog: `closest` called on an `EventTarget`, and a ref typed as `HTMLInputElement` | closed, not merged |
 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | [#17688](https://github.com/stdlib-js/stdlib/pull/17688) `fs/read-file-list` builds its results with an array literal, ending the `no-new-array` lint error | closed, not merged |
 
-States checked 25 December 2026. That is 20 merged changes across 8 projects: 19 pull requests merged directly, plus #273, closed when its commits were carried into #274; 20 of the 33 closed upstream pull requests were merged (61%), and 48 pull requests are open.
+States checked 28 December 2026. That is 27 pull requests merged directly, across 10 repositories, plus #273 on legacy2mcp, closed when its commits were carried into #274. 27 of the 52 closed upstream pull requests were merged (52%), and 31 are open.
 
 legacy2mcp v0.9.0 shipped on 20 December with that broker in it: 1,625 lines added across 15 files, 36 tests over a fake `pymqi` that records every MQI call. The project's README now lists me among its contributors.
 
@@ -162,7 +169,7 @@ Eleven files differ from kiwix-android's main branch, 45 lines added and 144 rem
 
 **Verification state:** the CAD self-check and host protocol/logic tests are reproducible in the repository (`verification.json`), but the ESP32 firmware is not yet compiled, flashed or bench-tested here, the live camera/OpenCV/pyserial/threads/preview host path is not run, and the physical trigger/Bowden/MG90S/BEC/fire-enable/E-stop/contactor/fuse/TTL hardware remains unverified. Treat the package as an editable design with explicit open commissioning gates, not a tested firing device.
 
-<img src="./assets/profile/stats.svg" width="100%" alt="20 merged pull requests across 8 projects; 61 percent of closed pull requests merged" />
+<img src="./assets/profile/stats.svg" width="100%" alt="27 merged pull requests across 10 repositories; 52 percent of closed pull requests merged" />
 
 <p align="center">
 <img align="top" src="./assets/profile/tab-contact.svg" width="100%" alt="Contact" />

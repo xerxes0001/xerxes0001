@@ -31,7 +31,10 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#282](https://github.com/OWASP/legacy2mcp/pull/282) a Scala analyzer for Play, Akka HTTP and Pekko: `conf/routes` and the directive DSL, action builders as auth, Slick and Doobie effects (merged in the #285 batch) | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#286](https://github.com/OWASP/legacy2mcp/pull/286) a Perl analyzer for CGI, Mojolicious, Dancer2 and Catalyst: routes, request inputs, DBI/DBIx::Class, HTTP, email, file and auth effects | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#301](https://github.com/OWASP/legacy2mcp/pull/301) a ColdFusion analyzer for CFML pages and components: a tag scanner for `.cfm` templates and remote `<cffunction>` methods, a second scanner for `<cfscript>` blocks and script-written components, and ColdBox handler actions | merged |
+| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#324](https://github.com/OWASP/legacy2mcp/pull/324) a VB.NET analyzer for ASP.NET MVC and WebForms, with the .NET side effects it can see | merged |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17227](https://github.com/DefectDojo/django-DefectDojo/pull/17227) a malformed XML report answers 400, not 500 | merged |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17255](https://github.com/DefectDojo/django-DefectDojo/pull/17255) a comma-separated CWE string in an npm audit advisory no longer aborts the import | merged |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17256](https://github.com/DefectDojo/django-DefectDojo/pull/17256) OPTIONS on the import endpoints answers with the endpoint's metadata, not 400 | merged |
 | [bat](https://github.com/sharkdp/bat) | [#4252](https://github.com/sharkdp/bat/pull/4252) bound the tab placeholder by the terminal width, ending a `--tabs` OOM | merged |
 | [detekt](https://github.com/detekt/detekt) | [#10018](https://github.com/detekt/detekt/pull/10018) `MayBeConstant` stops reporting vals that cannot legally be `const` | merged |
 | [goreleaser](https://github.com/goreleaser/goreleaser) | [#7416](https://github.com/goreleaser/goreleaser/pull/7416) `init` detects Poetry projects with no packages list instead of uv | merged |
@@ -53,8 +56,6 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [accordproject/template-engine](https://github.com/accordproject/template-engine) | [#266](https://github.com/accordproject/template-engine/pull/266) numbers drafted as text use the generation locale, not always Indian English | open |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17228](https://github.com/DefectDojo/django-DefectDojo/pull/17228) CyberWatch CVEs imported with their affected products | open |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17229](https://github.com/DefectDojo/django-DefectDojo/pull/17229) a reimport refreshes the matched finding's occurrence count | open |
-| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17255](https://github.com/DefectDojo/django-DefectDojo/pull/17255) a comma-separated CWE string in an npm audit advisory no longer aborts the import | open |
-| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17256](https://github.com/DefectDojo/django-DefectDojo/pull/17256) OPTIONS on the import endpoints answers with the endpoint's metadata, not 400 | open |
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4260](https://github.com/intelowlproject/IntelOwl/pull/4260) export `docker/.env.start.test` so compose sees it | open |
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4261](https://github.com/intelowlproject/IntelOwl/pull/4261) match every address inside a Spamhaus_DROP range | open |
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4262](https://github.com/intelowlproject/IntelOwl/pull/4262) an evaluation on a hash can be saved: `signatures` is read-only | open |
@@ -66,7 +67,7 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [CircuitVerse/cv-frontend-vue](https://github.com/CircuitVerse/cv-frontend-vue) | [#1699](https://github.com/CircuitVerse/cv-frontend-vue/pull/1699) two `vue-tsc` errors in the shortcut dialog: `closest` called on an `EventTarget`, and a ref typed as `HTMLInputElement` | closed, not merged |
 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | [#17688](https://github.com/stdlib-js/stdlib/pull/17688) `fs/read-file-list` builds its results with an array literal, ending the `no-new-array` lint error | closed, not merged |
 
-States checked 28 December 2026. That is 27 pull requests merged directly, across 10 repositories, plus #273 on legacy2mcp, closed when its commits were carried into #274. 27 of the 52 closed upstream pull requests were merged (52%), and 31 are open.
+States checked 29 December 2026. The table lists every merged pull request: 30 across 10 repositories, plus #273 on legacy2mcp, closed when its commits were carried into #274. 30 of the 55 closed upstream pull requests were merged (55%), and 28 are open.
 
 legacy2mcp v0.9.0 shipped on 20 December with that broker in it: 1,625 lines added across 15 files, 36 tests over a fake `pymqi` that records every MQI call. The project's README now lists me among its contributors.
 
@@ -169,7 +170,7 @@ Eleven files differ from kiwix-android's main branch, 45 lines added and 144 rem
 
 **Verification state:** the CAD self-check and host protocol/logic tests are reproducible in the repository (`verification.json`), but the ESP32 firmware is not yet compiled, flashed or bench-tested here, the live camera/OpenCV/pyserial/threads/preview host path is not run, and the physical trigger/Bowden/MG90S/BEC/fire-enable/E-stop/contactor/fuse/TTL hardware remains unverified. Treat the package as an editable design with explicit open commissioning gates, not a tested firing device.
 
-<img src="./assets/profile/stats.svg" width="100%" alt="27 merged pull requests across 10 repositories; 52 percent of closed pull requests merged" />
+<img src="./assets/profile/stats.svg" width="100%" alt="30 merged pull requests across 10 repositories; 55 percent of closed pull requests merged" />
 
 <p align="center">
 <img align="top" src="./assets/profile/tab-contact.svg" width="100%" alt="Contact" />

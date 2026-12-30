@@ -55,21 +55,44 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [DevSecOps Maturity Model](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-custom) | [#3](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-custom/pull/3) YAML generation works end to end: Dockerfile, README and example data | merged |
 | [DevSecOps Maturity Model](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-data) | [#88](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-data/pull/88) YAML generation exits non-zero when validation fails | merged |
 | [DevSecOps Maturity Model](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-data) | [#89](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-data/pull/89) Checkov and KICS IaC scanners added to the cloud configuration activity | merged |
-| [accordproject/template-engine](https://github.com/accordproject/template-engine) | [#266](https://github.com/accordproject/template-engine/pull/266) numbers drafted as text use the generation locale, not always Indian English | open |
-| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17228](https://github.com/DefectDojo/django-DefectDojo/pull/17228) CyberWatch CVEs imported with their affected products | open |
-| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17229](https://github.com/DefectDojo/django-DefectDojo/pull/17229) a reimport refreshes the matched finding's occurrence count | open |
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4260](https://github.com/intelowlproject/IntelOwl/pull/4260) export `docker/.env.start.test` so compose sees it | open |
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4261](https://github.com/intelowlproject/IntelOwl/pull/4261) match every address inside a Spamhaus_DROP range | open |
 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | [#4262](https://github.com/intelowlproject/IntelOwl/pull/4262) an evaluation on a hash can be saved: `signatures` is read-only | open |
-| [axios](https://github.com/axios/axios) | [#11576](https://github.com/axios/axios/pull/11576) keep `error.toJSON()` working when a config getter throws | open |
-| [fastify](https://github.com/fastify/fastify) | [#7400](https://github.com/fastify/fastify/pull/7400) send SharedArrayBuffer-backed TypedArrays as binary | open |
-| [Scrapling](https://github.com/D4Vinci/Scrapling) | [#631](https://github.com/D4Vinci/Scrapling/pull/631) match `allowed_domains` by host, not netloc, so a port is allowed | closed, not merged |
 | [capa-rules](https://github.com/mandiant/capa-rules) | [#1229](https://github.com/mandiant/capa-rules/pull/1229) stop reading PNG IDAT chunks as IDA references | open |
 | [Hypothesis](https://github.com/HypothesisWorks/hypothesis) | [#5058](https://github.com/HypothesisWorks/hypothesis/pull/5058) tear down explain-phase monitoring when the last tracer exits | closed, not merged |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17228](https://github.com/DefectDojo/django-DefectDojo/pull/17228) CyberWatch CVEs imported with their affected products | open |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17229](https://github.com/DefectDojo/django-DefectDojo/pull/17229) a reimport refreshes the matched finding's occurrence count | open |
+| [fastify](https://github.com/fastify/fastify) | [#7400](https://github.com/fastify/fastify/pull/7400) send SharedArrayBuffer-backed TypedArrays as binary | open |
+| [axios](https://github.com/axios/axios) | [#11576](https://github.com/axios/axios/pull/11576) keep `error.toJSON()` working when a config getter throws | open |
+| [Scrapling](https://github.com/D4Vinci/Scrapling) | [#631](https://github.com/D4Vinci/Scrapling/pull/631) match `allowed_domains` by host, not netloc, so a port is allowed | closed, not merged |
+| [accordproject/template-engine](https://github.com/accordproject/template-engine) | [#266](https://github.com/accordproject/template-engine/pull/266) numbers drafted as text use the generation locale, not always Indian English | open |
 | [CircuitVerse/cv-frontend-vue](https://github.com/CircuitVerse/cv-frontend-vue) | [#1699](https://github.com/CircuitVerse/cv-frontend-vue/pull/1699) two `vue-tsc` errors in the shortcut dialog: `closest` called on an `EventTarget`, and a ref typed as `HTMLInputElement` | closed, not merged |
+| [CircuitVerse/cv-frontend-vue](https://github.com/CircuitVerse/cv-frontend-vue) | [#1722](https://github.com/CircuitVerse/cv-frontend-vue/pull/1722) quick toolbar tooltips in v0 and v1 go through the existing translation keys instead of staying English | open |
 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | [#17688](https://github.com/stdlib-js/stdlib/pull/17688) `fs/read-file-list` builds its results with an array literal, ending the `no-new-array` lint error | closed, not merged |
+| [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | [#17816](https://github.com/stdlib-js/stdlib/pull/17816) `@stdlib/datasets/penguins` as a new dataset package, resolving #300 | open |
+| [Picard](https://github.com/metabrainz/picard) | [#3722](https://github.com/metabrainz/picard/pull/3722) a status message that is already formatted is not `%`-formatted a second time | open |
+| [pipx](https://github.com/pypa/pipx) | [#2801](https://github.com/pypa/pipx/pull/2801) `pipx uninstall` keeps an environment's metadata when Windows refuses to move it to the trash | open |
+| [ruxailab/sentiment-analysis-api](https://github.com/ruxailab/sentiment-analysis-api) | [#42](https://github.com/ruxailab/sentiment-analysis-api/pull/42) PyAV pinned below 19, because `faster-whisper` calls an audio loader API that 19 removed | open |
+| [ruxailab/web-eye-tracker-front](https://github.com/ruxailab/web-eye-tracker-front) | [#161](https://github.com/ruxailab/web-eye-tracker-front/pull/161) `state.pattern` follows the calibrated pattern, not only the runtime copy | open |
+| [pylint](https://github.com/pylint-dev/pylint) | [#12089](https://github.com/pylint-dev/pylint/pull/12089) E1142 stops firing on awaits and async comprehensions inside comprehensions | open |
+| [yamllint](https://github.com/adrienverge/yamllint) | [#865](https://github.com/adrienverge/yamllint/pull/865) the indentation rule no longer crashes when the expected indentation is unknown | open |
+| [PyYAML](https://github.com/yaml/pyyaml) | [#1052](https://github.com/yaml/pyyaml/pull/1052) a value that does not match its explicit `!!bool`, `!!int` or `!!float` tag raises `ConstructorError` instead of a raw Python exception | open |
+| [finbot-ctf](https://github.com/GenAI-Security-Project/finbot-ctf) | [#744](https://github.com/GenAI-Security-Project/finbot-ctf/pull/744) an LLM judge score outside 0 to 100, or not finite, is rejected instead of stored | open |
+| [owtf](https://github.com/owtf/owtf) | [#1566](https://github.com/owtf/owtf/pull/1566) plugin arguments that contain their own argument name are no longer corrupted | open |
+| [owtf](https://github.com/owtf/owtf) | [#1567](https://github.com/owtf/owtf/pull/1567) `FileLock.release()` is ownership-aware and safe to call twice | open |
+| [owtf](https://github.com/owtf/owtf) | [#1568](https://github.com/owtf/owtf/pull/1568) urlencoded request bodies survive `str_to_dict`, which split on every `=` and ignored `&` | open |
+| [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) | [#175](https://github.com/juice-shop/juice-shop-ctf/pull/175) no double slash when the configured Juice Shop URL ends in one | open |
+| [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) | [#176](https://github.com/juice-shop/juice-shop-ctf/pull/176) a config file that cannot be opened reports an error instead of crashing on the unhandled stream | open |
+| [zaproxy/community-scripts](https://github.com/zaproxy/community-scripts) | [#531](https://github.com/zaproxy/community-scripts/pull/531) the Drupal hash pattern in `Find Hashes.js` stops matching unrelated 52-character strings | open |
+| [zaproxy/action-baseline](https://github.com/zaproxy/action-baseline) | [#176](https://github.com/zaproxy/action-baseline/pull/176) `rules_file_name` reaches ZAP even when the rules file has no `IGNORE` entry | open |
+| [zaproxy/action-full-scan](https://github.com/zaproxy/action-full-scan) | [#141](https://github.com/zaproxy/action-full-scan/pull/141) the same rules-file fix for the full scan action | open |
+| [Precogly](https://github.com/precogly/precogly) | [#805](https://github.com/precogly/precogly/pull/805) a process node's handles stay on its visible frame | open |
+| [Precogly](https://github.com/precogly/precogly) | [#824](https://github.com/precogly/precogly/pull/824) zones are tinted by their trust level, so an imported TM-BOM no longer draws every zone the same green | open |
+| [Precogly](https://github.com/precogly/precogly) | [#828](https://github.com/precogly/precogly/pull/828) imported flows keep clear of the elements between their ends when the importer lays out a TM-BOM | open |
+| [Precogly](https://github.com/precogly/precogly) | [#829](https://github.com/precogly/precogly/pull/829) a trust boundary fence stays out of the zones on either side of it | open |
+| [Precogly](https://github.com/precogly/precogly) | [#833](https://github.com/precogly/precogly/pull/833) line style shows how a flow is protected instead of its type, and flows stop animating | open |
 
-States checked 30 December 2026. The table lists every merged pull request: 32 across 10 repositories, plus #273 on legacy2mcp, closed when its commits were carried into #274. 32 of the 59 closed upstream pull requests were merged (54%), and 32 are open.
+States checked 30 December 2026. The table lists every merged pull request, 32 across 10 repositories, plus #273 on legacy2mcp, closed when its commits were carried into #274, and every pull request still open, all 32 of them. 32 of the 59 closed upstream pull requests were merged (54%).
 
 legacy2mcp v0.9.0 shipped on 20 December with that broker in it: 1,625 lines added across 15 files, 36 tests over a fake `pymqi` that records every MQI call. The project's README now lists me among its contributors.
 

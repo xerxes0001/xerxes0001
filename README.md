@@ -32,6 +32,7 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#286](https://github.com/OWASP/legacy2mcp/pull/286) a Perl analyzer for CGI, Mojolicious, Dancer2 and Catalyst: routes, request inputs, DBI/DBIx::Class, HTTP, email, file and auth effects | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#301](https://github.com/OWASP/legacy2mcp/pull/301) a ColdFusion analyzer for CFML pages and components: a tag scanner for `.cfm` templates and remote `<cffunction>` methods, a second scanner for `<cfscript>` blocks and script-written components, and ColdBox handler actions | merged |
 | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#324](https://github.com/OWASP/legacy2mcp/pull/324) a VB.NET analyzer for ASP.NET MVC and WebForms, with the .NET side effects it can see | merged |
+| [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp) | [#469](https://github.com/OWASP/legacy2mcp/pull/469) property tests for the four JSON Schema converters (XSD, SQL, protobuf, CQL), generating inputs instead of checking the same hand-picked ones | merged |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17227](https://github.com/DefectDojo/django-DefectDojo/pull/17227) a malformed XML report answers 400, not 500 | merged |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17255](https://github.com/DefectDojo/django-DefectDojo/pull/17255) a comma-separated CWE string in an npm audit advisory no longer aborts the import | merged |
 | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17256](https://github.com/DefectDojo/django-DefectDojo/pull/17256) OPTIONS on the import endpoints answers with the endpoint's metadata, not 400 | merged |
@@ -48,6 +49,7 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [HSF/phoenix](https://github.com/HSF/phoenix) | [#1160](https://github.com/HSF/phoenix/pull/1160) a collection's cut ranges are widened to the values they are applied to, so a cut never hides objects behind a bound the slider cannot reach | merged |
 | [HSF/phoenix](https://github.com/HSF/phoenix) | [#1162](https://github.com/HSF/phoenix/pull/1162) JiveXML MET is converted to MeV so the panel shows 42.6 GeV instead of 0.0, and the drawn line keeps the length it had in GeV | merged |
 | [HSF/phoenix](https://github.com/HSF/phoenix) | [#1195](https://github.com/HSF/phoenix/pull/1195) `event-summary` gets behaviour tests: collection counts, metadata key precedence, and the MET magnitude with its fallbacks | merged |
+| [HSF/phoenix](https://github.com/HSF/phoenix) | [#1445](https://github.com/HSF/phoenix/pull/1445) EDM4hep jet energies converted to MeV, so `energy` and `et` are the same unit, with the drawn cone kept the size it is today | merged |
 | [CERT-Polska/Artemis](https://github.com/CERT-Polska/Artemis) | [#3736](https://github.com/CERT-Polska/Artemis/pull/3736) the task detail page links to its parent task by UID | merged |
 | [CERT-Polska/Artemis](https://github.com/CERT-Polska/Artemis) | [#3737](https://github.com/CERT-Polska/Artemis/pull/3737) `subdomain_enumeration` applies its wildcard filter only when a wildcard exists and keeps names with no A record, so dangling CNAMEs reach the DNS detector | merged |
 | [DevSecOps Maturity Model](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-custom) | [#3](https://github.com/devsecopsmaturitymodel/DevSecOps-MaturityModel-custom/pull/3) YAML generation works end to end: Dockerfile, README and example data | merged |
@@ -67,7 +69,7 @@ Second-year B.Tech Computer Engineering student in Pune. I build security toolin
 | [CircuitVerse/cv-frontend-vue](https://github.com/CircuitVerse/cv-frontend-vue) | [#1699](https://github.com/CircuitVerse/cv-frontend-vue/pull/1699) two `vue-tsc` errors in the shortcut dialog: `closest` called on an `EventTarget`, and a ref typed as `HTMLInputElement` | closed, not merged |
 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | [#17688](https://github.com/stdlib-js/stdlib/pull/17688) `fs/read-file-list` builds its results with an array literal, ending the `no-new-array` lint error | closed, not merged |
 
-States checked 29 December 2026. The table lists every merged pull request: 30 across 10 repositories, plus #273 on legacy2mcp, closed when its commits were carried into #274. 30 of the 55 closed upstream pull requests were merged (55%), and 28 are open.
+States checked 30 December 2026. The table lists every merged pull request: 32 across 10 repositories, plus #273 on legacy2mcp, closed when its commits were carried into #274. 32 of the 59 closed upstream pull requests were merged (54%), and 32 are open.
 
 legacy2mcp v0.9.0 shipped on 20 December with that broker in it: 1,625 lines added across 15 files, 36 tests over a fake `pymqi` that records every MQI call. The project's README now lists me among its contributors.
 
@@ -170,7 +172,7 @@ Eleven files differ from kiwix-android's main branch, 45 lines added and 144 rem
 
 **Verification state:** the CAD self-check and host protocol/logic tests are reproducible in the repository (`verification.json`), but the ESP32 firmware is not yet compiled, flashed or bench-tested here, the live camera/OpenCV/pyserial/threads/preview host path is not run, and the physical trigger/Bowden/MG90S/BEC/fire-enable/E-stop/contactor/fuse/TTL hardware remains unverified. Treat the package as an editable design with explicit open commissioning gates, not a tested firing device.
 
-<img src="./assets/profile/stats.svg" width="100%" alt="30 merged pull requests across 10 repositories; 55 percent of closed pull requests merged" />
+<img src="./assets/profile/stats.svg" width="100%" alt="32 merged pull requests across 10 repositories; 54 percent of closed pull requests merged" />
 
 <p align="center">
 <img align="top" src="./assets/profile/tab-contact.svg" width="100%" alt="Contact" />

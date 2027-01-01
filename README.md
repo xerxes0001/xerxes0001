@@ -196,6 +196,9 @@ Eleven files differ from kiwix-android's main branch, 45 lines added and 144 rem
 **Verification state:** the CAD self-check and host protocol/logic tests are reproducible in the repository (`verification.json`), but the ESP32 firmware is not yet compiled, flashed or bench-tested here, the live camera/OpenCV/pyserial/threads/preview host path is not run, and the physical trigger/Bowden/MG90S/BEC/fire-enable/E-stop/contactor/fuse/TTL hardware remains unverified. Treat the package as an editable design with explicit open commissioning gates, not a tested firing device.
 
 <img src="./assets/profile/stats.svg" width="100%" alt="32 merged pull requests across 10 repositories; 54 percent of closed pull requests merged" />
+<p align="center">
+<a href="https://legacy2mcp.com/badge/xerxes0001"><img src="https://legacy2mcp.com/badge/xerxes0001/image.png?v=5" width="380" alt="OWASP legacy2mcp gold contributor badge: Top Contributor, 10 merged pull requests" /></a>
+</p>
 
 <p align="center">
 <img align="top" src="./assets/profile/tab-contact.svg" width="100%" alt="Contact" />
@@ -207,3 +210,4 @@ Open an issue on any repo above, or comment on one of those pull requests.
 <p align="center">
 <a href="https://github.com/xerxes0001?tab=repositories">All of my repositories</a> &nbsp;&middot;&nbsp; <a href="https://github.com/pulls?q=is%3Apr+author%3Axerxes0001">All of my pull requests</a>
 </p>
+
